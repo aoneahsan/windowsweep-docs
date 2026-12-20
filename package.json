@@ -24,7 +24,8 @@
   "scripts": {
     "docusaurus": "docusaurus",
     "start": "docusaurus start --port 5972 --host 0.0.0.0",
-    "build": "NODE_OPTIONS=--no-experimental-webstorage docusaurus build && yarn seo:contract",
+    "build": "yarn compare:data && NODE_OPTIONS=--no-experimental-webstorage docusaurus build && yarn seo:contract",
+    "compare:data": "node plugins/comparison-data.mts",
     "seo:contract": "node plugins/seo-contract.mts",
     "swizzle": "docusaurus swizzle",
     "clear": "docusaurus clear",

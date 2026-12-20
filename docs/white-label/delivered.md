@@ -24,6 +24,14 @@ The installers are not signed with a paid code-signing certificate, exactly like
 
 The published package still makes no network calls, so it carries no licence check. The engine's self-test still fails a build that adds one.
 
+## What a person sees on first run
+
+**The installer.** The `.exe` installs for the current user and asks for no administrator rights. The `.msi` installs for every user of the machine, so Windows asks once. SmartScreen then shows *"Windows protected your PC"*, and the person chooses **More info** and **Run anyway**. Put that on your download page before they meet it; the [desktop app page](../desktop.md#windows-may-warn-you-the-first-time-you-install-this) has wording you can follow.
+
+**The command line.** The first interactive run asks one question: whether the person writes code on this PC. The answer decides how much of the package and build caches is kept, and [Developer mode](../developer-mode.md) explains both answers. Every section then names what it would remove before it removes anything.
+
+**The proof.** Both groups write a log and a JSON report for each run, with the bytes each section reclaimed. [Reports and logs](../reports-and-logs.md) lists the fields, which is what you will want open when a customer asks what a run did.
+
 ## What does not change
 
 Your build refuses the same protected paths, keeps the same dry-run and the same declared roots. The [safety model](../safety-model.md) applies unchanged. A rebrand changes the name, icon and colours. Changing a rule is custom work, quoted and agreed before anyone writes it.

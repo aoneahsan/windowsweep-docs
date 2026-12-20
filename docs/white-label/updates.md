@@ -13,6 +13,16 @@ Every licence includes six months of updates from the purchase date. An update i
 | Desktop app | A new build on your GitHub Releases page; installed copies find it with your update key and offer it |
 | Command-line tool (npm) | A new version of your package; the next `npx` run picks it up |
 
+## What a release usually holds
+
+Releases are listed in the [changelog](../changelog.md), newest first, with the sections each one touched. Version 1.5.0, for example, added Store apps to the uninstall list and three sections that install the Windows, driver and app updates a person picks. A change to a protected path is in there too, and it reaches your build in the same way.
+
+The command line has one version number and the desktop app follows it. A customer can read theirs with `--version`, so a support question can start from the right page of the changelog.
+
+## Telling your customers
+
+The desktop app offers an update itself: **Later** or **Install and restart**. A run in progress finishes first. The command line never checks for a release, so a customer who installed it globally has to install the newer package; one who uses `npx` gets the new version the next time `npx` fetches it. If you schedule a weekly run for someone, it uses the global install, so that is the copy to keep current.
+
 ## After six months
 
 Without a renewal your builds keep working on the last version published for you. Nothing is switched off.

@@ -1,0 +1,822 @@
+{
+  "lastChecked": "2026-12-20",
+  "features": [
+    {
+      "key": "caches",
+      "label": "Clears browser and app caches"
+    },
+    {
+      "key": "logs",
+      "label": "Clears log files"
+    },
+    {
+      "key": "trackers",
+      "label": "Clears tracking cookies"
+    },
+    {
+      "key": "orphans",
+      "label": "Finds folders left by removed software"
+    },
+    {
+      "key": "uninstaller",
+      "label": "Uninstalls programs"
+    },
+    {
+      "key": "free-use",
+      "label": "Free to use"
+    },
+    {
+      "key": "open-source",
+      "label": "Open source"
+    },
+    {
+      "key": "no-ads",
+      "label": "States no third-party ads or bundled offers"
+    }
+  ],
+  "ours": {
+    "caches": "yes",
+    "logs": "yes",
+    "trackers": "no",
+    "orphans": "yes",
+    "uninstaller": "yes",
+    "free-use": "yes",
+    "open-source": "yes",
+    "no-ads": "yes"
+  },
+  "competitors": [
+    {
+      "slug": "ccleaner",
+      "name": "CCleaner",
+      "officialUrl": "https://www.ccleaner.com/ccleaner",
+      "whatItIs": "A Windows cleaner from Gen Digital with a free edition and two paid subscriptions that add driver and software updates, a performance optimizer and automatic cleaning.",
+      "lastChecked": "2026-12-20",
+      "prices": [
+        {
+          "plan": "CCleaner Free",
+          "amount": 0,
+          "currency": "USD",
+          "period": "month",
+          "note": "1 device",
+          "source": "https://www.ccleaner.com/ccleaner",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "plan": "CCleaner Professional",
+          "amount": 29.95,
+          "currency": "USD",
+          "period": "year",
+          "note": "First year, 1 device; the page states a renewal price of $44.95 a year",
+          "source": "https://www.ccleaner.com/ccleaner",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "plan": "CCleaner Professional Plus",
+          "amount": 39.95,
+          "currency": "USD",
+          "period": "year",
+          "note": "First year, 3 devices; the page states a renewal price of $64.95 a year",
+          "source": "https://www.ccleaner.com/ccleaner",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "caches": {
+          "status": "yes",
+          "source": "https://www.ccleaner.com/ccleaner",
+          "checkedOn": "2026-12-20"
+        },
+        "logs": {
+          "status": "not-stated"
+        },
+        "trackers": {
+          "status": "not-stated"
+        },
+        "orphans": {
+          "status": "not-stated"
+        },
+        "uninstaller": {
+          "status": "not-stated"
+        },
+        "free-use": {
+          "status": "yes",
+          "source": "https://www.ccleaner.com/ccleaner",
+          "checkedOn": "2026-12-20"
+        },
+        "open-source": {
+          "status": "not-stated"
+        },
+        "no-ads": {
+          "status": "not-stated"
+        }
+      },
+      "strongerThere": "Choose CCleaner if you want a performance optimizer, a sleep mode for background apps and a cloud drive cleaner in the same subscription.",
+      "strongerHere": "Choose windowsweep if you want every section in the free plan, a dry-run that deletes nothing, a command line with no run limit and MIT source you can read."
+    },
+    {
+      "slug": "bleachbit",
+      "name": "BleachBit",
+      "officialUrl": "https://www.bleachbit.org/",
+      "whatItIs": "An open-source cleaner for Windows and Linux that previews every file before deletion and can shred files and wipe free space.",
+      "lastChecked": "2026-12-20",
+      "prices": [
+        {
+          "plan": "BleachBit",
+          "amount": 0,
+          "currency": "USD",
+          "period": "month",
+          "note": "The page says 100% free forever, GPLv3",
+          "source": "https://www.bleachbit.org/",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "caches": {
+          "status": "yes",
+          "source": "https://www.bleachbit.org/",
+          "checkedOn": "2026-12-20"
+        },
+        "logs": {
+          "status": "yes",
+          "source": "https://www.bleachbit.org/",
+          "checkedOn": "2026-12-20"
+        },
+        "trackers": {
+          "status": "yes",
+          "source": "https://www.bleachbit.org/",
+          "checkedOn": "2026-12-20"
+        },
+        "orphans": {
+          "status": "not-stated"
+        },
+        "uninstaller": {
+          "status": "not-stated"
+        },
+        "free-use": {
+          "status": "yes",
+          "source": "https://www.bleachbit.org/",
+          "checkedOn": "2026-12-20"
+        },
+        "open-source": {
+          "status": "yes",
+          "source": "https://www.bleachbit.org/",
+          "checkedOn": "2026-12-20"
+        },
+        "no-ads": {
+          "status": "yes",
+          "source": "https://www.bleachbit.org/",
+          "checkedOn": "2026-12-20"
+        }
+      },
+      "strongerThere": "Choose BleachBit if you want cookies, history and browser traces cleared, secure shredding, Linux support and custom CleanerML rules, with no run count at all.",
+      "strongerHere": "Choose windowsweep if you want orphaned AppData and leftover Program Files folders found, programs uninstalled from the same tool, and a desktop window that syncs run history to your account."
+    },
+    {
+      "slug": "wise-disk-cleaner",
+      "name": "Wise Disk Cleaner",
+      "officialUrl": "https://www.wisecleaner.com/wise-disk-cleaner.html",
+      "whatItIs": "A free Windows disk cleaner from WiseCleaner with scheduled cleaning, a defrag and TRIM tool and a privacy sweep of browser traces.",
+      "lastChecked": "2026-12-20",
+      "prices": [
+        {
+          "plan": "Wise Disk Cleaner",
+          "amount": 0,
+          "currency": "USD",
+          "period": "month",
+          "note": "The page says completely free to download and use",
+          "source": "https://www.wisecleaner.com/wise-disk-cleaner.html",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "caches": {
+          "status": "yes",
+          "source": "https://www.wisecleaner.com/wise-disk-cleaner.html",
+          "checkedOn": "2026-12-20"
+        },
+        "logs": {
+          "status": "yes",
+          "source": "https://www.wisecleaner.com/wise-disk-cleaner.html",
+          "checkedOn": "2026-12-20"
+        },
+        "trackers": {
+          "status": "yes",
+          "source": "https://www.wisecleaner.com/wise-disk-cleaner.html",
+          "checkedOn": "2026-12-20"
+        },
+        "orphans": {
+          "status": "yes",
+          "source": "https://www.wisecleaner.com/wise-disk-cleaner.html",
+          "checkedOn": "2026-12-20"
+        },
+        "uninstaller": {
+          "status": "not-stated"
+        },
+        "free-use": {
+          "status": "yes",
+          "source": "https://www.wisecleaner.com/wise-disk-cleaner.html",
+          "checkedOn": "2026-12-20"
+        },
+        "open-source": {
+          "status": "not-stated"
+        },
+        "no-ads": {
+          "status": "not-stated"
+        }
+      },
+      "strongerThere": "Choose Wise Disk Cleaner if you want cookies and history cleared, a defrag and TRIM pass and scheduled cleaning, all without a run count.",
+      "strongerHere": "Choose windowsweep if you want a rehearsal first, every target named before it is touched, an uninstaller in the same tool and source you can read."
+    },
+    {
+      "slug": "glary-utilities",
+      "name": "Glary Utilities",
+      "officialUrl": "https://www.glarysoft.com/glary-utilities/",
+      "whatItIs": "A free all-in-one Windows toolkit of more than 20 tools with a paid Pro edition that adds a deeper scan and scheduled maintenance.",
+      "lastChecked": "2026-12-20",
+      "prices": [
+        {
+          "plan": "Glary Utilities",
+          "amount": 0,
+          "currency": "USD",
+          "period": "month",
+          "note": "The page calls it free",
+          "source": "https://www.glarysoft.com/glary-utilities/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "plan": "Glary Utilities Pro",
+          "amount": 39.95,
+          "currency": "USD",
+          "period": "year",
+          "note": "3 PCs",
+          "source": "https://www.glarysoft.com/store/",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "caches": {
+          "status": "yes",
+          "source": "https://www.glarysoft.com/glary-utilities/",
+          "checkedOn": "2026-12-20"
+        },
+        "logs": {
+          "status": "yes",
+          "source": "https://www.glarysoft.com/glary-utilities/",
+          "checkedOn": "2026-12-20"
+        },
+        "trackers": {
+          "status": "not-stated"
+        },
+        "orphans": {
+          "status": "not-stated"
+        },
+        "uninstaller": {
+          "status": "yes",
+          "source": "https://www.glarysoft.com/glary-utilities/",
+          "checkedOn": "2026-12-20"
+        },
+        "free-use": {
+          "status": "yes",
+          "source": "https://www.glarysoft.com/glary-utilities/",
+          "checkedOn": "2026-12-20"
+        },
+        "open-source": {
+          "status": "not-stated"
+        },
+        "no-ads": {
+          "status": "not-stated"
+        }
+      },
+      "strongerThere": "Choose Glary Utilities if you want registry repair, file recovery and a duplicate finder in one toolkit with one-click maintenance.",
+      "strongerHere": "Choose windowsweep if you want thirty-three numbered sections that never change meaning, a dry-run before any real run, and a command line that costs nothing and is never counted."
+    },
+    {
+      "slug": "microsoft-pc-manager",
+      "name": "Microsoft PC Manager",
+      "officialUrl": "https://pcmanager.microsoft.com/en-us",
+      "whatItIs": "Microsoft's own cleanup and health app for Windows 10 and 11, with a boost button, storage management and pop-up management.",
+      "lastChecked": "2026-12-20",
+      "prices": [
+        {
+          "plan": "Microsoft PC Manager",
+          "amount": 0,
+          "currency": "USD",
+          "period": "month",
+          "note": "The Microsoft Store listing title reads Free download and install on Windows, and the product page says to download and use it for free on a PC",
+          "source": "https://apps.microsoft.com/detail/9pm860492szd",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "caches": {
+          "status": "not-stated"
+        },
+        "logs": {
+          "status": "not-stated"
+        },
+        "trackers": {
+          "status": "not-stated"
+        },
+        "orphans": {
+          "status": "not-stated"
+        },
+        "uninstaller": {
+          "status": "not-stated"
+        },
+        "free-use": {
+          "status": "yes",
+          "source": "https://apps.microsoft.com/detail/9pm860492szd",
+          "checkedOn": "2026-12-20"
+        },
+        "open-source": {
+          "status": "not-stated"
+        },
+        "no-ads": {
+          "status": "not-stated"
+        }
+      },
+      "strongerThere": "Choose Microsoft PC Manager if you want a cleanup, storage and health check from Microsoft itself, installed from the Microsoft Store.",
+      "strongerHere": "Choose windowsweep if you want to see each path before it is touched, find orphaned folders from removed programs, and read the source of the engine that does it."
+    },
+    {
+      "slug": "storage-sense",
+      "name": "Storage Sense",
+      "officialUrl": "https://support.microsoft.com/en-us/windows/manage-drive-space-with-storage-sense-654f6ada-7bfc-45e5-966b-e24aded96ad5",
+      "whatItIs": "The option built into Windows Settings that deletes temporary files, empties the Recycle Bin after a time and can make cloud files online-only.",
+      "lastChecked": "2026-12-20",
+      "prices": [
+        {
+          "plan": "Built into Windows",
+          "amount": null,
+          "currency": "USD",
+          "period": "month",
+          "note": "A Windows setting; no separate price is stated on the page",
+          "source": "https://support.microsoft.com/en-us/windows/manage-drive-space-with-storage-sense-654f6ada-7bfc-45e5-966b-e24aded96ad5",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "caches": {
+          "status": "not-stated"
+        },
+        "logs": {
+          "status": "not-stated"
+        },
+        "trackers": {
+          "status": "not-stated"
+        },
+        "orphans": {
+          "status": "not-stated"
+        },
+        "uninstaller": {
+          "status": "not-stated"
+        },
+        "free-use": {
+          "status": "yes",
+          "source": "https://support.microsoft.com/en-us/windows/manage-drive-space-with-storage-sense-654f6ada-7bfc-45e5-966b-e24aded96ad5",
+          "checkedOn": "2026-12-20"
+        },
+        "open-source": {
+          "status": "not-stated"
+        },
+        "no-ads": {
+          "status": "not-stated"
+        }
+      },
+      "strongerThere": "Choose Storage Sense if you want nothing to install: temporary files and the Recycle Bin handled by Windows on a schedule, on the system drive.",
+      "strongerHere": "Choose windowsweep if you want app caches, shader caches, package manager caches, logs and leftover folders covered too, with a report of what each run reclaimed."
+    },
+    {
+      "slug": "revo-uninstaller",
+      "name": "Revo Uninstaller",
+      "officialUrl": "https://www.revouninstaller.com/products/revo-uninstaller-pro/",
+      "whatItIs": "An uninstaller from VS Revo Group that runs a program's own uninstaller, then scans for leftover files and registry entries; the Pro edition adds forced uninstall and install monitoring.",
+      "lastChecked": "2026-12-20",
+      "prices": [
+        {
+          "plan": "Revo Uninstaller Free",
+          "amount": 0,
+          "currency": "USD",
+          "period": "month",
+          "source": "https://www.revouninstaller.com/products/revo-uninstaller-free/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "plan": "Revo Uninstaller Pro",
+          "amount": 12.47,
+          "currency": "USD",
+          "period": "year",
+          "note": "1 PC, 1-year subscription; the page shows a Holidays 2026 banner reading -50%, and this price was $24.95 on 2026-11-07. 2 PCs $17.47, 3 PCs $19.96",
+          "source": "https://www.revouninstaller.com/products/revo-uninstaller-pro/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "plan": "Revo Uninstaller Pro Portable",
+          "amount": 14.97,
+          "currency": "USD",
+          "period": "year",
+          "note": "1-year subscription; under the same Holidays 2026 banner, and $29.95 on 2026-11-07",
+          "source": "https://www.revouninstaller.com/products/revo-uninstaller-pro/",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "caches": {
+          "status": "not-stated"
+        },
+        "logs": {
+          "status": "not-stated"
+        },
+        "trackers": {
+          "status": "not-stated"
+        },
+        "orphans": {
+          "status": "yes",
+          "source": "https://www.revouninstaller.com/products/revo-uninstaller-pro/",
+          "checkedOn": "2026-12-20"
+        },
+        "uninstaller": {
+          "status": "yes",
+          "source": "https://www.revouninstaller.com/products/revo-uninstaller-free/",
+          "checkedOn": "2026-12-20"
+        },
+        "free-use": {
+          "status": "yes",
+          "source": "https://www.revouninstaller.com/products/revo-uninstaller-free/",
+          "checkedOn": "2026-12-20"
+        },
+        "open-source": {
+          "status": "not-stated"
+        },
+        "no-ads": {
+          "status": "not-stated"
+        }
+      },
+      "strongerThere": "Choose Revo Uninstaller if uninstalling is the whole job: trace logs recorded at install time, forced uninstall of broken programs and a logs database for stubborn ones.",
+      "strongerHere": "Choose windowsweep if you want caches, logs and leftovers in one pass with the uninstaller, every protected path refused the same way, and an engine under an MIT licence."
+    },
+    {
+      "slug": "advanced-systemcare",
+      "name": "Advanced SystemCare",
+      "officialUrl": "https://www.iobit.com/en/advancedsystemcarefree.php",
+      "whatItIs": "IObit's all-in-one Windows cleaner with a free edition and a Pro subscription that adds deeper junk cleaning, registry cleaning and automatic privacy sweeps.",
+      "lastChecked": "2026-12-20",
+      "prices": [
+        {
+          "plan": "Advanced SystemCare Free",
+          "amount": 0,
+          "currency": "USD",
+          "period": "month",
+          "source": "https://www.iobit.com/en/advancedsystemcarefree.php",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "plan": "Advanced SystemCare Pro",
+          "amount": 16.77,
+          "currency": "USD",
+          "period": "year",
+          "note": "1 PC, promotional price shown with $29.99 struck through",
+          "source": "https://www.iobit.com/en/advancedsystemcarepro.php",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "caches": {
+          "status": "yes",
+          "source": "https://www.iobit.com/en/advancedsystemcarefree.php",
+          "checkedOn": "2026-12-20"
+        },
+        "logs": {
+          "status": "yes",
+          "source": "https://www.iobit.com/en/advancedsystemcarefree.php",
+          "checkedOn": "2026-12-20"
+        },
+        "trackers": {
+          "status": "partial",
+          "source": "https://www.iobit.com/en/advancedsystemcarefree.php",
+          "checkedOn": "2026-12-20"
+        },
+        "orphans": {
+          "status": "yes",
+          "source": "https://www.iobit.com/en/advancedsystemcarefree.php",
+          "checkedOn": "2026-12-20"
+        },
+        "uninstaller": {
+          "status": "yes",
+          "source": "https://www.iobit.com/en/advancedsystemcarefree.php",
+          "checkedOn": "2026-12-20"
+        },
+        "free-use": {
+          "status": "yes",
+          "source": "https://www.iobit.com/en/advancedsystemcarefree.php",
+          "checkedOn": "2026-12-20"
+        },
+        "open-source": {
+          "status": "not-stated"
+        },
+        "no-ads": {
+          "status": "not-stated"
+        }
+      },
+      "strongerThere": "Choose Advanced SystemCare if you want an AI mode that picks what to clean, a startup optimizer and online-trace sweeping in the same window.",
+      "strongerHere": "Choose windowsweep if you want a numbered catalogue instead of a mode, a rehearsal that deletes nothing, and a command line you can script with no account."
+    },
+    {
+      "slug": "system-ninja",
+      "name": "System Ninja",
+      "officialUrl": "https://singularlabs.com/software/system-ninja/",
+      "whatItIs": "A small Windows cleaner from SingularLabs with a free edition and a Pro edition that comes with the yearly Pro Club membership.",
+      "lastChecked": "2026-12-20",
+      "prices": [
+        {
+          "plan": "System Ninja Free",
+          "amount": 0,
+          "currency": "USD",
+          "period": "month",
+          "source": "https://singularlabs.com/software/system-ninja/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "plan": "SingularLabs Pro Club",
+          "amount": 14.95,
+          "currency": "USD",
+          "period": "year",
+          "note": "Pro Club Standard, 12 months; includes System Ninja Pro",
+          "source": "https://singularlabs.com/club/join/",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "caches": {
+          "status": "yes",
+          "source": "https://singularlabs.com/software/system-ninja/",
+          "checkedOn": "2026-12-20"
+        },
+        "logs": {
+          "status": "not-stated"
+        },
+        "trackers": {
+          "status": "yes",
+          "source": "https://singularlabs.com/software/system-ninja/",
+          "checkedOn": "2026-12-20"
+        },
+        "orphans": {
+          "status": "not-stated"
+        },
+        "uninstaller": {
+          "status": "yes",
+          "source": "https://singularlabs.com/software/system-ninja/",
+          "checkedOn": "2026-12-20"
+        },
+        "free-use": {
+          "status": "yes",
+          "source": "https://singularlabs.com/software/system-ninja/",
+          "checkedOn": "2026-12-20"
+        },
+        "open-source": {
+          "status": "not-stated"
+        },
+        "no-ads": {
+          "status": "yes",
+          "source": "https://singularlabs.com/software/system-ninja/",
+          "checkedOn": "2026-12-20"
+        }
+      },
+      "strongerThere": "Choose System Ninja if you want cookies and browser history cleared from thirty-plus browsers, a process manager and a portable Pro edition.",
+      "strongerHere": "Choose windowsweep if you want leftover folders from removed software found, admin-only sections such as Windows Update caches and event logs, and run reports you can export."
+    },
+    {
+      "slug": "wiztree",
+      "name": "WizTree",
+      "officialUrl": "https://diskanalyzer.com/",
+      "whatItIs": "A disk space analyzer from Antibody Software that reads the NTFS master file table to show the largest files and folders in seconds.",
+      "lastChecked": "2026-12-20",
+      "prices": [
+        {
+          "plan": "WizTree (personal use)",
+          "amount": 0,
+          "currency": "USD",
+          "period": "month",
+          "note": "The page says free for personal use",
+          "source": "https://diskanalyzer.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "plan": "Supporter code, Individual",
+          "amount": 25,
+          "currency": "USD",
+          "period": "one-time",
+          "note": "Supporter codes do not expire; free upgrades for one year",
+          "source": "https://diskanalyzer.com/donate",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "caches": {
+          "status": "not-stated"
+        },
+        "logs": {
+          "status": "not-stated"
+        },
+        "trackers": {
+          "status": "not-stated"
+        },
+        "orphans": {
+          "status": "not-stated"
+        },
+        "uninstaller": {
+          "status": "not-stated"
+        },
+        "free-use": {
+          "status": "yes",
+          "source": "https://diskanalyzer.com/",
+          "checkedOn": "2026-12-20"
+        },
+        "open-source": {
+          "status": "not-stated"
+        },
+        "no-ads": {
+          "status": "not-stated"
+        }
+      },
+      "strongerThere": "Choose WizTree if the question is where the space went: a tree map of every file in seconds, duplicate finding and CSV export.",
+      "strongerHere": "Choose windowsweep if you want the caches, logs and leftovers removed as well as measured, with each target named before it is touched."
+    },
+    {
+      "slug": "treesize",
+      "name": "TreeSize",
+      "officialUrl": "https://www.jam-software.com/treesize",
+      "whatItIs": "A disk space manager from JAM Software in Free, Personal and Professional editions, with deletion and bulk file actions inside the folder view.",
+      "lastChecked": "2026-12-20",
+      "prices": [
+        {
+          "plan": "TreeSize Free",
+          "amount": 0,
+          "currency": "USD",
+          "period": "month",
+          "note": "For private use in a non-commercial environment",
+          "source": "https://www.jam-software.com/treesize_free",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "plan": "TreeSize Personal, single licence",
+          "amount": 25.2,
+          "currency": "USD",
+          "period": "year",
+          "note": "Subscription, annual billing; a perpetual model is also offered",
+          "source": "https://customers.jam-software.de/prices.php?language=EN&article_no=90",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "caches": {
+          "status": "not-stated"
+        },
+        "logs": {
+          "status": "not-stated"
+        },
+        "trackers": {
+          "status": "not-stated"
+        },
+        "orphans": {
+          "status": "not-stated"
+        },
+        "uninstaller": {
+          "status": "not-stated"
+        },
+        "free-use": {
+          "status": "yes",
+          "source": "https://www.jam-software.com/treesize_free",
+          "checkedOn": "2026-12-20"
+        },
+        "open-source": {
+          "status": "not-stated"
+        },
+        "no-ads": {
+          "status": "not-stated"
+        }
+      },
+      "strongerThere": "Choose TreeSize if you want to sort files by size, age or type, delete or move in bulk, and in the Professional edition scan servers and network shares on a schedule.",
+      "strongerHere": "Choose windowsweep if you want a cleaner that already knows the cache, log and leftover paths, refuses the protected ones, and reports the bytes each section reclaimed."
+    },
+    {
+      "slug": "bulk-crap-uninstaller",
+      "name": "Bulk Crap Uninstaller",
+      "officialUrl": "https://www.bcuninstaller.com/",
+      "whatItIs": "An open-source bulk uninstaller that removes many programs in one batch with little input, then finds the leftovers.",
+      "lastChecked": "2026-12-20",
+      "prices": [
+        {
+          "plan": "Bulk Crap Uninstaller",
+          "amount": 0,
+          "currency": "USD",
+          "period": "month",
+          "note": "Apache 2.0 licence, free for private and commercial use",
+          "source": "https://www.bcuninstaller.com/",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "caches": {
+          "status": "not-stated"
+        },
+        "logs": {
+          "status": "not-stated"
+        },
+        "trackers": {
+          "status": "not-stated"
+        },
+        "orphans": {
+          "status": "yes",
+          "source": "https://www.bcuninstaller.com/",
+          "checkedOn": "2026-12-20"
+        },
+        "uninstaller": {
+          "status": "yes",
+          "source": "https://www.bcuninstaller.com/",
+          "checkedOn": "2026-12-20"
+        },
+        "free-use": {
+          "status": "yes",
+          "source": "https://www.bcuninstaller.com/",
+          "checkedOn": "2026-12-20"
+        },
+        "open-source": {
+          "status": "yes",
+          "source": "https://www.bcuninstaller.com/",
+          "checkedOn": "2026-12-20"
+        },
+        "no-ads": {
+          "status": "not-stated"
+        }
+      },
+      "strongerThere": "Choose Bulk Crap Uninstaller if you have dozens of programs to remove at once, including Steam and portable apps, and want it scripted with no run count.",
+      "strongerHere": "Choose windowsweep if you want the caches and logs cleared in the same run as the uninstall, one program at a time with its own uninstaller, and a dry-run first."
+    },
+    {
+      "slug": "avast-cleanup",
+      "name": "Avast Cleanup",
+      "officialUrl": "https://www.avast.com/cleanup",
+      "whatItIs": "Avast's paid PC cleaner, now part of the Avast One app, with junk removal, an app uninstaller, sleep mode for background programs and automatic maintenance.",
+      "lastChecked": "2026-12-20",
+      "prices": [
+        {
+          "plan": "Avast One with Cleanup Premium, 1 Windows PC",
+          "amount": 32.99,
+          "currency": "USD",
+          "period": "year",
+          "note": "First year; the page states a renewal price of $65.99 a year",
+          "source": "https://www.avast.com/cleanup",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "plan": "Avast One with Cleanup Premium, 10 devices",
+          "amount": 34.99,
+          "currency": "USD",
+          "period": "year",
+          "note": "First year; the page states a renewal price of $79.99 a year",
+          "source": "https://www.avast.com/cleanup",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "caches": {
+          "status": "yes",
+          "source": "https://www.avast.com/cleanup",
+          "checkedOn": "2026-12-20"
+        },
+        "logs": {
+          "status": "not-stated"
+        },
+        "trackers": {
+          "status": "yes",
+          "source": "https://www.avast.com/cleanup",
+          "checkedOn": "2026-12-20"
+        },
+        "orphans": {
+          "status": "yes",
+          "source": "https://www.avast.com/cleanup",
+          "checkedOn": "2026-12-20"
+        },
+        "uninstaller": {
+          "status": "yes",
+          "source": "https://www.avast.com/cleanup",
+          "checkedOn": "2026-12-20"
+        },
+        "free-use": {
+          "status": "partial",
+          "source": "https://www.avast.com/cleanup",
+          "checkedOn": "2026-12-20"
+        },
+        "open-source": {
+          "status": "not-stated"
+        },
+        "no-ads": {
+          "status": "not-stated"
+        }
+      },
+      "strongerThere": "Choose Avast Cleanup if you want bloatware detection backed by a cloud reputation system, an uninstall simulator and sleep mode for programs you keep.",
+      "strongerHere": "Choose windowsweep if you want a free plan that runs every section rather than a 30-day trial, a command line with no run limit, and a dry-run before anything is removed."
+    }
+  ]
+}

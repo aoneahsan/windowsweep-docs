@@ -6,18 +6,22 @@ topics: [compare, moving]
 
 # Moving from Wise Disk Cleaner
 
-**Last checked 7 November 2026.** Wise Disk Cleaner is free, from WiseCleaner, with scheduled cleaning, a defrag and TRIM tool and a privacy sweep of browser traces. Its page covers temporary files, old updates, logs and uninstalled residues.
+<RivalIntro slug="wise-disk-cleaner" />
 
-Wise Disk Cleaner suits you if cookies and history are part of the clean, or you rely on its defrag and TRIM pass; it does all of it with no run count. windowsweep suits you if you want a rehearsal before anything goes, every target named before it is touched, an uninstaller in the same tool, and source you can read.
+The steps below rebuild a weekly clean in windowsweep: rehearse it, read the list, then put it on a timer.
+
+## Which one to pick
+
+<RivalChoice slug="wise-disk-cleaner" />
 
 ## Which sections match
 
 Sections 7, 9 and 10 cover browser caches, Windows user caches and user temp. Section 12 takes Windows Update and system temp when elevated, and sections 23 and 27 list what uninstalled programs left. Each path is on the [sections page](../sections.md).
 
-Not coming with you:
+windowsweep has neither of these:
 
-- Cookies and history. Wise Disk Cleaner's privacy sweep clears them; windowsweep does not.
-- Defrag and TRIM, which windowsweep lacks.
+- A cookie and history sweep. Browser profiles are left alone.
+- A defrag or TRIM pass.
 
 ## Rebuilding your schedule
 
@@ -48,27 +52,10 @@ Uninstalled residues are interactive here: `npx windowsweep --only 23` for AppDa
 
 In the [desktop app](../desktop.md), the same engine with a window, a real run counts against your plan's allowance; a dry-run and the command line never do. The [safety model](../safety-model.md) shows what windowsweep refuses on every run.
 
-## Wise Disk Cleaner's price, 7 November 2026
+## What Wise Disk Cleaner costs
 
-As WiseCleaner's page gave it that day. [Open Wise Disk Cleaner's site](https://www.wisecleaner.com/wise-disk-cleaner.html) before you decide.
+<RivalPrices slug="wise-disk-cleaner" />
 
-| Plan | Price | Terms | Where it was read |
-|---|---|---|---|
-| Wise Disk Cleaner | $0 | The page says completely free to download and use | [Source](https://www.wisecleaner.com/wise-disk-cleaner.html), read 7 November 2026 |
+## What each one does
 
-For windowsweep, plans and the Free plan's run count are on the [pricing page](https://windowsweep.aoneahsan.com/pricing).
-
-## Feature rows
-
-| The job | Wise Disk Cleaner | windowsweep |
-|---|---|---|
-| Clears browser and app caches | Yes ([source](https://www.wisecleaner.com/wise-disk-cleaner.html)) | Yes |
-| Clears log files | Yes ([source](https://www.wisecleaner.com/wise-disk-cleaner.html)) | Yes |
-| Clears tracking cookies | Yes ([source](https://www.wisecleaner.com/wise-disk-cleaner.html)) | No |
-| Finds folders left by removed software | Yes ([source](https://www.wisecleaner.com/wise-disk-cleaner.html)) | Yes |
-| Uninstalls programs | Not stated on the pages we checked | Yes |
-| Free to use | Yes ([source](https://www.wisecleaner.com/wise-disk-cleaner.html)) | Yes |
-| Open source | Not stated on the pages we checked | Yes |
-| States no third-party ads or bundled offers | Not stated on the pages we checked | Yes |
-
-Where a row reads "Not stated on the pages we checked", WiseCleaner's page did not say either way. The website version: [Wise Disk Cleaner and windowsweep](https://windowsweep.aoneahsan.com/compare/wise-disk-cleaner).
+<RivalJobs slug="wise-disk-cleaner" />

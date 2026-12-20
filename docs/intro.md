@@ -1,89 +1,89 @@
 ---
 id: intro
 slug: /
-title: 'windowsweep - a Windows cleanup CLI that names every path first'
+title: 'windowsweep documentation: scan, clean, check'
 sidebar_label: 'windowsweep documentation'
-description: 'Windows cleanup CLI for caches, temp files and items you choose. Protected folders remain refused; scan first to measure without deleting.'
+description: 'The windowsweep manual: install it, scan a Windows PC without deleting anything, read what each of the 33 sections removes, and find the log afterwards.'
 topics: [windows, cleanup, cli, disk-space, overview]
 ---
-# windowsweep
 
-**Get windowsweep:** [Windows desktop app](https://github.com/aoneahsan/windowsweep/releases/latest/download/windowsweep-setup.exe) · `npx windowsweep` ([npm](https://www.npmjs.com/package/windowsweep)) · [website](https://windowsweep.aoneahsan.com) · [installers with sizes and checksums](https://windowsweep.aoneahsan.com/download) · [all apps](/apps)
+<head>
+  <script type="application/ld+json">{`{"@context":"https://schema.org","@type":"SoftwareApplication","@id":"https://windowsweep.aoneahsan.com/#software","name":"windowsweep","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 10 (1809 and later), Windows 11","url":"https://windowsweep.aoneahsan.com/","offers":{"@type":"Offer","name":"Command line","price":"0","priceCurrency":"USD","url":"https://windowsweep.aoneahsan.com/pricing"}}`}</script>
+</head>
 
-windowsweep reclaims disk space on a Windows machine from caches, temp files, superseded tool releases and
-items you choose. It names paths before it touches them. Documents, credentials and browser state are
-protected. Section 19 can offer large or old files in Downloads and folders you add; it selects nothing for you.
+# windowsweep documentation
 
-Start with `npx windowsweep --scan`. It measures every target and deletes nothing.
+windowsweep frees disk space on Windows 10 and 11. It clears caches, temp files and old tool versions, and it
+can list programs, leftovers and large files for you to choose from. This is the manual for both ways to run it:
+the command line, which starts with `npx windowsweep`, and the desktop app, a window over the same engine.
 
-The [README](https://github.com/aoneahsan/windowsweep#readme) is the short version; this folder is the manual.
+You may be here because drive C: is nearly full, or because someone sent you a command and you want to know what
+it does before you press Enter. Both are good reasons to start with a scan. `npx windowsweep --scan` measures
+every cleanup target on the machine and deletes nothing.
 
-## What people ask before they run it
+The work is split into 33 numbered sections, 0 to 32. Section 1 is the yarn cache, 7 is the browsers, 17 is old
+`node_modules` folders. Each has an entry that names what it removes and what it leaves alone, so you can run
+one and skip the rest. Documents, Pictures, saved logins and cookies are on a list no section can reach.
 
-**How do I free up disk space on Windows without deleting anything important?**
-Start with `npx windowsweep --scan`, which deletes nothing and measures what is present. The safe batch
-clears caches and temp files; personal files require you to choose them. Read the [safety model](./safety-model.md)
-before a real run.
-
-**Does this cleanup tool send my data anywhere?**
-No. Cleanup never touches the network, and the engine's own code holds no network call: self-test check [9] greps its own source for HTTP and socket calls and fails the build if it finds any. Only sections 30, 31 and 32, for the rows you pick, ask Windows Update or winget to download; windowsweep itself sends nothing. The desktop application is a separate program: it sends usage and crash reports. There is no switch. In 1.1.0 no destination was configured in the build; from 1.2.0 all four are.
-
-| The question | Where it is answered |
-|---|---|
-| How do I delete `node_modules` from old projects? | [Sections 0-32](./sections.md), section 17 |
-| How do I clear the yarn or npm cache safely? | [Sections 0-32](./sections.md), sections 1 and 3 |
-| How do I uninstall programs and Store apps, and what they leave behind? | [Sections 0-32](./sections.md), sections 26 and 27 |
-| How do I pick Windows, driver and app updates one at a time? | [Sections 0-32](./sections.md), sections 30-32 |
-| Is it safe to use a Windows cleaner - will it delete my files? | [Safety model](./safety-model.md) |
-| How do I see what it will delete before it deletes it? | [Quick start](./quick-start.md) |
-| Windows Update / SoftwareDistribution is taking up space | [Admin sections and elevation](./admin-and-elevation.md) |
-| How do I run a cleanup on a schedule? | [CLI reference](./cli-reference.md), `--install-task` |
+If you would rather see the product first, the [windowsweep website](https://windowsweep.aoneahsan.com/) shows
+what a run looks like, [Download](https://windowsweep.aoneahsan.com/download) has both installers with their
+checksums, and [Pricing](https://windowsweep.aoneahsan.com/pricing) has the desktop plans.
 
 ## Start here
 
-| If you want to... | Read |
-|---|---|
-| Install it in under a minute | [Installation](./installation.md) |
-| Run your first cleanup | [Quick start](./quick-start.md) |
-| Read every guarantee before deleting anything | [Safety model](./safety-model.md) |
-| Know what the developer question changes | [Developer mode](./developer-mode.md) |
+1. **Check the requirements.** [Installation](./installation.md) covers `npx`, a global install and a clone
+   without Node. Windows PowerShell 5.1, which Windows already has, is enough.
+2. **Scan.** Run `npx windowsweep --scan` and read the sizes. The
+   [quick start](./quick-start.md) shows the four commands in order.
+3. **Read what is refused.** The [safety model](./safety-model.md) lists the protected paths and how you can
+   test them on your own machine.
+4. **Rehearse, then run.** `--dry-run` prints every step of a real run and removes nothing. Drop the flag when
+   the list looks right.
+5. **Check the result.** Each run leaves a log and a JSON report; [Reports and logs](./reports-and-logs.md)
+   says where they are.
 
-## Reference
+## Popular guides
 
-| Page | What it covers |
-|---|---|
-| [Sections 0-32](./sections.md) | Every section: what it touches, which flags tune it, how it behaves in dry-run and batch mode |
-| [CLI reference](./cli-reference.md) | Every mode, option, exit code, environment variable and config key |
-| [Profiles](./profiles.md) | The named bundles: `dev`, `minimal`, `cache-only`, `system`, `deep`, `audit` |
-| [Admin sections and elevation](./admin-and-elevation.md) | What needs Administrator rights, how `--elevate` works, the hibernation decision |
-| [Reports and logs](./reports-and-logs.md) | What a run writes under `%USERPROFILE%\.windowsweep`, the JSON schema, exports |
-| [Desktop app](./desktop.md) | The window over the same engine: what it adds, what it collects, the SmartScreen note, where it writes |
-| [Desktop plans](./plans.md) | Real-run allowance, checkout and referrals |
-| [Required updates](./updates.md) | Notices and installing a required release |
-| [Policy notice](./legal-notice.md) | Terms and Privacy links in the desktop app and website |
-| [Desktop tours](./desktop-tours.md) | Page tours and the walkthrough |
-| [AI integration guide](./ai-integration-guide.md) | The contract for an agent or a script: `--json`, exit codes, guarantees |
+- [Sections 0-32](./sections.md): what each section removes, which flags change it and how it behaves in a dry run.
+- [CLI reference](./cli-reference.md): every option, exit code and setting, and `--install-task` for a weekly run.
+- [Profiles](./profiles.md): run a named group of sections, such as `dev` or `cache-only`, instead of listing numbers.
+- [Desktop app](./desktop.md): the window, the Windows SmartScreen warning on first run, and what the app sends.
+- [Developer mode](./developer-mode.md): what changes when you say you write code on this PC.
+- [Admin sections and elevation](./admin-and-elevation.md): Windows Update leftovers, the hibernation file and other work that needs Administrator.
+- [Troubleshooting](./troubleshooting.md): a section was skipped, a script was blocked, a number looks wrong.
+- [Desktop plans](./plans.md): what counts as a real run, and what Free, Pro and Team include.
+- [Moving from another cleaner](./compare/index.md): which windowsweep section does the job you used CCleaner, BleachBit or WizTree for.
+- [AI integration guide](./ai-integration-guide.md): `--json`, exit codes and the guarantees a script can rely on.
 
-## When something is off
+## Questions before a first run
 
-| Page | What it covers |
-|---|---|
-| [Troubleshooting](./troubleshooting.md) | Symptom, cause, fix |
-| [FAQ](./faq.mdx) | The questions people ask first |
+**Will it delete my documents or photos?**
+Not on its own. Documents, Pictures, Desktop, Music, Videos and cloud-sync folders are protected. Section 19 can
+list large or old files in Downloads and in folders you add; it selects nothing, and the files you pick go to
+the Recycle Bin.
 
-## Meta
+**What does it cost?**
+The command line is free, with every section and no run limit. The desktop app has a free plan with a monthly
+allowance of real runs, and paid plans that remove it. Scans and dry runs are never counted.
 
-| Page | What it covers |
-|---|---|
-| [The windowsweep team](./about.md) | Its channels, the sibling tools, how to support the work |
-| [Project status](https://github.com/aoneahsan/windowsweep/blob/main/docs/features/windowsweep-completion/00-tracker.json) | Every phase and sub-task with its state, its evidence and its commit |
+**Does it send my data anywhere?**
+The command line sends nothing. Sections 30, 31 and 32 ask Windows Update or winget to download the updates you
+pick. The desktop app is a separate program that does send usage and crash reports, and there is no switch for
+that; [Desktop app](./desktop.md) lists them.
 
-## Quick contact
+**Can I undo a cleanup?**
+Mostly no. Cleared caches are gone and get rebuilt by the programs that own them. Files you pick in section 19
+go to the Recycle Bin, and registry entries are exported to a file before they are removed.
 
-| Channel | Where |
-|---|---|
-| **Issues** | https://github.com/aoneahsan/windowsweep/issues |
-| **Author** | [The windowsweep team](./about.md) - [contact form](https://windowsweep.aoneahsan.com/contact), after signing in |
-| **Support the work** | https://aoneahsan.com/payment?project-id=windowsweep&project-identifier=windowsweep |
+**Which version do these pages describe?**
+Version 1.5.0 of the command line and the desktop app. The [changelog](./changelog.md) has every release before it.
 
-Last Updated: 2026-11-14 - tool version 1.5.0
+## The rest of the manual
+
+For the desktop app: [page tours and the walkthrough](./desktop-tours.md),
+[installing a required update](./updates.md) and [the policy notice](./legal-notice.md). For everything else: the
+[FAQ](./faq.mdx), [who makes windowsweep](./about.md), [the licence for a build under your own
+name](./white-label/index.md), [every place it is released](/apps) and the [list of all pages](/sitemap).
+
+Something wrong or missing? [Open an issue](https://github.com/aoneahsan/windowsweep/issues) or use the
+[contact form](https://windowsweep.aoneahsan.com/contact) after signing in.

@@ -1,0 +1,122 @@
+/** `/ecosystem`, in the docs site's Infima tokens. */
+.lead {
+  max-width: 46rem;
+  font-size: 1.15rem;
+  color: var(--ifm-color-emphasis-800);
+}
+
+.views {
+  display: flex;
+  gap: 0.25rem;
+  margin-block: 2rem 1rem;
+}
+
+.views button {
+  min-block-size: 44px;
+  padding-inline: 1rem;
+  font: inherit;
+  font-weight: 600;
+  color: var(--ifm-font-color-base);
+  cursor: pointer;
+  background: transparent;
+  border: 1px solid var(--ifm-color-emphasis-500);
+  border-radius: var(--ifm-global-radius);
+}
+
+.views button[aria-pressed='true'] {
+  color: var(--ifm-background-color);
+  background: var(--ifm-color-primary-darkest);
+  border-color: var(--ifm-color-primary-darkest);
+}
+
+.grid,
+.list {
+  display: grid;
+  gap: 0 2.5rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.list {
+  max-width: 48rem;
+}
+
+.grid li,
+.list li {
+  display: grid;
+  grid-template-columns: 2.5rem minmax(0, 1fr);
+  gap: 1rem;
+  align-content: start;
+  padding-block: 1.25rem;
+  border-block-start: 1px solid var(--ifm-color-emphasis-300);
+}
+
+/* Some marks were drawn for light pages, so each sits on white in both appearances. */
+.grid img,
+.list img {
+  box-sizing: border-box;
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+  padding: 4px;
+  object-fit: contain;
+  background: #fff;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: var(--ifm-global-radius);
+}
+
+.name {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.grid p,
+.list p {
+  margin: 0.25rem 0 0;
+}
+
+.grid .kind,
+.list .kind {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.links a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  margin-inline-end: 1.25rem;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.scroll {
+  overflow-x: auto;
+}
+
+.scroll table {
+  display: table;
+  width: 100%;
+  min-width: 46rem;
+}
+
+.scroll th {
+  text-align: start;
+}
+
+.scroll td {
+  vertical-align: top;
+}
+
+@media (min-width: 700px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1100px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

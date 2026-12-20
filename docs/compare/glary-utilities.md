@@ -6,20 +6,24 @@ topics: [compare, moving]
 
 # Moving from Glary Utilities
 
-**Last checked 7 November 2026.** Glary Utilities is a free toolkit of more than 20 Windows tools, with a paid Pro edition that adds a deeper scan and scheduled maintenance. windowsweep is one of those jobs, disk cleanup, and nothing else.
+<RivalIntro slug="glary-utilities" />
 
-Keep Glary for registry repair, file recovery, the duplicate finder and one-click maintenance. Move the cleanup if you would rather have thirty-three numbered sections that never change meaning, a dry-run before any real run, and a command line that costs nothing and is never counted.
+windowsweep does disk cleanup and uninstalling, and none of a toolkit's other jobs. This guide moves those two and leaves the rest of Glary Utilities where it is.
 
-## Two Glary tools have a counterpart
+## Which one to pick
 
-Disk Cleanup and the uninstaller. Glary's Disk Cleanup page lists temporary files and internet cache, which sections 7 to 10 cover. Sections 12 and 16 reach the logs from an elevated run, and section 16 is permanent. Section 26 is the uninstaller. The [sections page](../sections.md) has every path.
+<RivalChoice slug="glary-utilities" />
 
-Everything else in the toolkit stays put:
+## The two jobs that move
 
-- Registry repair, file recovery and the duplicate finder.
+Disk cleanup and uninstalling. Sections 7 to 10 cover temporary files and browser caches. Sections 12 and 16 reach the logs from an elevated run, and section 16 is permanent. Section 26 is the uninstaller. The [sections page](../sections.md) has every path.
+
+What windowsweep has no answer for:
+
+- Registry repair, file recovery and finding duplicates.
 - Tracking cookies, if Glary or another tool clears them for you. windowsweep never does.
 
-## Swapping out Disk Cleanup
+## Moving the disk cleanup
 
 1. Start with the read-only scan, which measures each target:
 
@@ -45,32 +49,14 @@ Everything else in the toolkit stays put:
    npx windowsweep --dry-run --only 12 --elevate --yes
    ```
 
-For Glary's uninstaller, `npx windowsweep --only 26` lists installed programs and runs the uninstaller each one registered.
+To uninstall a program, `npx windowsweep --only 26` lists installed programs and runs the uninstaller each one registered.
 
 The [desktop app](../desktop.md) puts a window on the same engine. Real runs there count against your plan's allowance, and dry-runs and the command line are not counted. The refusals behind every section are in the [safety model](../safety-model.md).
 
-## Glary's prices, 7 November 2026
+## What Glary Utilities costs
 
-Taken from Glarysoft's pages that day. Check the store before buying: [open Glary Utilities's site](https://www.glarysoft.com/glary-utilities/).
+<RivalPrices slug="glary-utilities" />
 
-| Plan | Price | Terms | Where it was read |
-|---|---|---|---|
-| Glary Utilities | $0 | The page calls it free | [Source](https://www.glarysoft.com/glary-utilities/), read 7 November 2026 |
-| Glary Utilities Pro | $39.95 a year | 3 PCs | [Source](https://www.glarysoft.com/store/), read 7 November 2026 |
+## What each one does
 
-windowsweep's side, with the Free plan's run limit, is on the [pricing page](https://windowsweep.aoneahsan.com/pricing).
-
-## The cleanup jobs compared
-
-| The job | Glary Utilities | windowsweep |
-|---|---|---|
-| Clears browser and app caches | Yes ([source](https://www.glarysoft.com/glary-utilities/)) | Yes |
-| Clears log files | Yes ([source](https://www.glarysoft.com/glary-utilities/)) | Yes |
-| Clears tracking cookies | Not stated on the pages we checked | No |
-| Finds folders left by removed software | Not stated on the pages we checked | Yes |
-| Uninstalls programs | Yes ([source](https://www.glarysoft.com/glary-utilities/)) | Yes |
-| Free to use | Yes ([source](https://www.glarysoft.com/glary-utilities/)) | Yes |
-| Open source | Not stated on the pages we checked | Yes |
-| States no third-party ads or bundled offers | Not stated on the pages we checked | Yes |
-
-"Not stated on the pages we checked" means Glarysoft's page was silent, not that the answer is no. Side by side on the website: [Glary Utilities and windowsweep](https://windowsweep.aoneahsan.com/compare/glary-utilities).
+<RivalJobs slug="glary-utilities" />

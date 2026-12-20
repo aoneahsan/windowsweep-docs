@@ -1,6 +1,6 @@
 # WindowSweep docs — active guide
 
-**Last Updated:** 2026-11-27
+**Last Updated:** 2026-12-20
 
 <!-- fleet:node-26-13-1 v1 --> Node 26.13.1 LTS (.nvmrc), packages latest — 2026-11-16
 
@@ -10,7 +10,7 @@ This public Docusaurus repository is the GitHub Pages documentation site for the
 
 ## Content ownership and safety
 
-Pages here mirror `../windowsweep/docs/`, plus the root AI integration guide. Fix the product source page first, then mirror it with Docusaurus front matter. `faq.mdx` is special: its FAQPage JSON-LD must match visible answers exactly. Never imply a deletion can be undone. The CLI is destructive; explain permanence where relevant. This public repo contains no secret or working `.env`.
+Pages here mirror `../windowsweep/docs/`, plus the root AI integration guide. Fix the product source page first, then mirror it with Docusaurus front matter. The home (`intro.md`), `compare/`, `white-label/` and `src/data/related.ts` (the "Read next" list under each page) belong to this site and mirror nothing. `faq.mdx` is special: its FAQPage JSON-LD must match visible answers exactly. Never imply a deletion can be undone. The CLI is destructive; explain permanence where relevant. This public repo contains no secret or working `.env`.
 
 `docs/MANUAL-TASKS.md` and `docs/story/` are private working records under the content source tree and must stay excluded from the generated site. The Docusaurus config enforces that exclusion. Never add Firebase Hosting or a billing target to the docs site. The canonical URL is `windowsweep-docs.aoneahsan.com` with HTTPS.
 
@@ -20,7 +20,11 @@ Use Yarn: `yarn install --immutable`, `yarn gates` (typecheck and Docusaurus bui
 
 `plugins/site-pages.ts` builds `/sitemap`, `/feed` and `/feed.xml` from the sidebar and `docs/changelog.md` (Keep a Changelog, `## [X.Y.Z] - YYYY-MM-DD`) and dates every `sitemap.xml` URL from git (an uncommitted file reads as today). The build fails on an undated release, an undated sitemap URL, or a `/search` page without `noindex`. `plugins/rehype-table-scroll.ts` puts every table in a labelled, focusable scroll region.
 
-SEO contract (2026-11-27, windowsweep-docs#1): `trailingSlash: true` (GitHub Pages 301s `/x` to `/x/`); front matter uses `topics:`, never `tags:` (no generated tag pages; old `/tags/*` redirect through `plugins/seo-redirects.mts` and `@docusaurus/plugin-client-redirects`); `plugins/faq-schema.ts` writes FAQPage from the built home and white-label FAQ pages; the publisher `@graph` (Ahsan Mahmood, Zaions, the team, the product) is in `docusaurus.config.ts`. `yarn build` ends with `yarn seo:contract` (`plugins/seo-contract.mts`) over `build/`. Only the 404 page and `/search` may carry `noindex`. Search-console work is recorded in `docs/search-consoles/fix-log.md` (never published).
+SEO contract (2026-11-27, windowsweep-docs#1): `trailingSlash: true` (GitHub Pages 301s `/x` to `/x/`); front matter uses `topics:`, never `tags:` (no generated tag pages; old `/tags/*` redirect through `plugins/seo-redirects.mts` and `@docusaurus/plugin-client-redirects`); `plugins/faq-schema.ts` writes FAQPage from the built home and white-label FAQ pages; the publisher `@graph` (Ahsan Mahmood, Zaions, the team, the product) is in `src/data/publisher-graph.ts`. `yarn build` ends with `yarn seo:contract` (`plugins/seo-contract.mts`) over `build/`. Only the 404 page and `/search` may carry `noindex`. Search-console work is recorded in `docs/search-consoles/fix-log.md` (never published).
+
+Compare guides (2026-12-20): no fact about another product is typed into `docs/compare/*.md`. The `<Rival…>` components read `src/data/competitors.json`, which `yarn compare:data` (the first step of `yarn build`) rewrites from the website's `docs/comparison-hub/competitors.json` when that checkout is beside this one. To refresh: update the website's file, then rebuild here and commit the copy. The contract fails on a typed price, date or maker's address.
+
+"More from Zaions" and `/ecosystem`: the products, their order and this site's own line for each are in `src/data/ecosystem.json`; windowsweep is never in it.
 
 `blog/` holds the team's posts, one `.md` each (front matter: `slug`, `title`, `description`, `authors: [{ name: The windowsweep team, url: https://windowsweep-docs.aoneahsan.com/about/ }]` inline - no `authors.yml`, so no author pages - no `tags`, `image`, `date`; `{/* truncate */}` after the opening line), each image in `static/img/social/`. Empty, the blog stays off; the first post turns on the blog, its RSS and Atom feeds (`/blog/rss.xml`, beside the release feed `/feed.xml`), its search index, its sitemap entries (dated from git; `/blog` by its newest post), its Blog group on `/sitemap` and Posts on `/feed`, and the Blog links. The words live in `src/data/blog.ts` (2026-11-22).
 

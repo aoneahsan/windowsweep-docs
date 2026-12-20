@@ -6,18 +6,19 @@ topics: [compare, moving]
 
 # Moving from System Ninja
 
-**Last checked 7 November 2026.** System Ninja is a small Windows cleaner from SingularLabs. The free edition clears cookies and browser history from more than thirty browsers, and the Pro edition comes with the yearly Pro Club membership.
+<RivalIntro slug="system-ninja" />
 
-Stay with System Ninja if cookies and history are the point, or you use its process manager or the portable Pro edition. windowsweep leaves cookies and history alone. It earns its place with leftover folders from removed software, admin-only sections such as Windows Update caches and event logs, and run reports you can export.
+windowsweep leaves cookies and browser history alone, so this guide moves the cache work and adds the folders removed software left.
+
+## Which one to pick
+
+<RivalChoice slug="system-ninja" />
 
 ## Cache work, admin sections, leftovers
 
 Sections 7 to 10 cover browser, desktop-app and Windows user caches and user temp. Sections 12 and 16 reach Windows Update caches and event logs when elevated; section 16 is permanent. The [sections page](../sections.md) lists the paths.
 
-System Ninja keeps:
-
-- Clearing cookies and history.
-- The process manager and the portable Pro edition.
+windowsweep does not clear cookies or history, and it has no process manager.
 
 ## Bringing the browser routine across
 
@@ -47,32 +48,14 @@ System Ninja keeps:
    npx windowsweep --export html latest
    ```
 
-Section 23 lists orphaned AppData folders and section 27 leftover program folders, neither of which System Ninja's page mentions.
+Section 23 lists orphaned AppData folders and section 27 leftover program folders.
 
 In the [desktop app](../desktop.md), a real run counts against your plan's allowance; dry-runs and the command line are never counted. What windowsweep refuses, and why, is in the [safety model](../safety-model.md).
 
-## SingularLabs' prices, 7 November 2026
+## What System Ninja costs
 
-From SingularLabs' pages that day. Pro comes through club membership, so [open System Ninja's site](https://singularlabs.com/software/system-ninja/) to see what the club includes now.
+<RivalPrices slug="system-ninja" />
 
-| Plan | Price | Terms | Where it was read |
-|---|---|---|---|
-| System Ninja Free | $0 | - | [Source](https://singularlabs.com/software/system-ninja/), read 7 November 2026 |
-| SingularLabs Pro Club | $14.95 a year | Pro Club Standard, 12 months; includes System Ninja Pro | [Source](https://singularlabs.com/club/join/), read 7 November 2026 |
+## What each one does
 
-For windowsweep's prices and the Free plan's run limit, see the [pricing page](https://windowsweep.aoneahsan.com/pricing).
-
-## The rows that matter
-
-| The job | System Ninja | windowsweep |
-|---|---|---|
-| Clears browser and app caches | Yes ([source](https://singularlabs.com/software/system-ninja/)) | Yes |
-| Clears log files | Not stated on the pages we checked | Yes |
-| Clears tracking cookies | Yes ([source](https://singularlabs.com/software/system-ninja/)) | No |
-| Finds folders left by removed software | Not stated on the pages we checked | Yes |
-| Uninstalls programs | Yes ([source](https://singularlabs.com/software/system-ninja/)) | Yes |
-| Free to use | Yes ([source](https://singularlabs.com/software/system-ninja/)) | Yes |
-| Open source | Not stated on the pages we checked | Yes |
-| States no third-party ads or bundled offers | Yes ([source](https://singularlabs.com/software/system-ninja/)) | Yes |
-
-The three "Not stated" rows are ones SingularLabs' page did not address, which leaves them open rather than no. On the website: [System Ninja and windowsweep](https://windowsweep.aoneahsan.com/compare/system-ninja).
+<RivalJobs slug="system-ninja" />

@@ -11,12 +11,24 @@
  *   graph (the person, Zaions, the team, the site, the product) is in the initial HTML (SA-P20, P24, P29, P30).
  * - The FAQ pages carry FAQPage JSON-LD whose every question is visible on the page.
  * - No generated tag or blog author page is left (SA-P32): `/tags/*` answer only with redirects.
+ * - Titles are at most 70 characters, and no two pages share a title or a description; each page has one `<h1>`.
+ * - The docs home (`seo-contract-home.mts`), the "More from Zaions" band, `/ecosystem/`, the compare guides and
+ *   the links between pages (`seo-contract-links.mts`).
  * - Every `sitemap.xml` URL is slashed, exists in the output and is not a redirect or utility page.
  * - Every redirect the site promises exists, and lands on a page that exists (SA-P31).
  */
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { type Comparison, comparisonProblems } from './comparison-data.mts';
+import { homeProblems } from './seo-contract-home.mts';
+import { quoted, textOf } from './seo-contract-html.mts';
+import {
+  compareProblems,
+  inboundProblems,
+  type Product,
+  showcaseProblems,
+} from './seo-contract-links.mts';
 import { type Redirect, seoRedirects } from './seo-redirects.mts';
 
 const PAGE_EXCEPTIONS = new Set(['404.html', 'search/index.html']);
@@ -124,6 +136,36 @@ export function pageProblems(html: string, file: string, siteUrl: string): strin
   return problems.map((problem) => `${file}: ${problem}`);
 }
 
+/** Every public page in the output by route (`/`, `/faq/`), its attribute quotes restored. */
+function publicPages(outDir: string): Map<string, string> {
+  const pages = new Map<string, string>();
+  for (const file of htmlFiles(outDir)) {
+    const html = readFileSync(path.join(outDir, file), 'utf8');
+    if (!PAGE_EXCEPTIONS.has(file) && !isRedirectPage(html))
+      pages.set(`/${file.replace(/index\.html$/, '')}`, quoted(html));
+  }
+  return pages;
+}
+
+/** Titles and descriptions across the site, and one `<h1>` a page. */
+function headProblems(pages: ReadonlyMap<string, string>): string[] {
+  const problems: string[] = [];
+  const seen = new Map<string, string>();
+  for (const [route, html] of pages) {
+    const title = textOf(/<title[^>]*>([\s\S]*?)<\/title>/.exec(html)?.[1] ?? '');
+    const description = /<meta[^>]+name="description"[^>]*content="([^"]*)"/.exec(html)?.[1] ?? '';
+    if (title.length > 70) problems.push(`${route}: a ${title.length}-character title`);
+    const headings = count(html, /<h1[\s>]/g);
+    if (headings !== 1) problems.push(`${route}: ${headings} <h1> elements`);
+    for (const words of [`title "${title}"`, `description "${description}"`]) {
+      const first = seen.get(words);
+      if (first) problems.push(`${route}: the same ${words.slice(0, 60)} as ${first}`);
+      else seen.set(words, route);
+    }
+  }
+  return problems;
+}
+
 /** The file GitHub Pages serves for a route under `trailingSlash: true`. */
 const servedFile = (outDir: string, route: string): string =>
   path.join(outDir, route.replace(/^\/|\/$/g, ''), 'index.html');
@@ -189,12 +231,22 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   if (!/^\s*onBrokenLinks: 'throw',/m.test(config)) problems.push("onBrokenLinks must be 'throw'");
   if (existsSync(path.join(siteDir, 'blog', 'authors.yml')))
     problems.push('blog/authors.yml generates /blog/authors (SA-P32)');
+  const outDir = path.join(siteDir, 'build');
+  const readJson = (file: string): unknown =>
+    JSON.parse(readFileSync(path.join(siteDir, 'src', 'data', file), 'utf8'));
+  const products = (readJson('ecosystem.json') as { products: Product[] }).products;
+  const comparison = readJson('competitors.json') as Comparison;
+  const version = /const TOOL_VERSION\s*=\s*'([^']+)'/.exec(config)?.[1] ?? '';
+  const pages = publicPages(outDir);
+  const home = pages.get('/') ?? '';
   problems.push(
-    ...checkBuild({
-      outDir: path.join(siteDir, 'build'),
-      siteUrl,
-      redirects: seoRedirects(siteDir),
-    })
+    ...checkBuild({ outDir, siteUrl, redirects: seoRedirects(siteDir) }),
+    ...headProblems(pages),
+    ...homeProblems(home, { nodes: ldNodes(home, problems), version }),
+    ...showcaseProblems(pages, (html) => ldNodes(html, problems), products),
+    ...comparisonProblems(comparison),
+    ...compareProblems(pages, comparison, path.join(siteDir, 'docs', 'compare')),
+    ...inboundProblems(pages)
   );
   if (problems.length > 0) {
     process.stderr.write(

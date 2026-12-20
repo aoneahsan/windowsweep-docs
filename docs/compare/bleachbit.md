@@ -6,20 +6,25 @@ topics: [compare, moving]
 
 # Moving from BleachBit
 
-**Last checked 7 November 2026.** BleachBit is an open-source cleaner for Windows and Linux. It previews every file before deletion, can shred files and wipe free space, and has no run count at all.
+<RivalIntro slug="bleachbit" />
 
-If you use it for cookies, history and browser traces, on Linux, or with CleanerML rules you wrote yourself, stay with it: windowsweep does none of that and refuses to touch cookies. What windowsweep adds is the part BleachBit's page does not state. It finds orphaned AppData and leftover Program Files folders, uninstalls programs from the same tool, and its desktop window syncs run history to your account.
+The two can share a machine, and this guide assumes they will: BleachBit for what it already does for you, windowsweep for what removed programs left behind.
+
+## Which one to pick
+
+<RivalChoice slug="bleachbit" />
 
 ## Keep BleachBit, add the leftovers
 
-The two can sit on one machine. Sections 7 to 10 do the same cache and temp work BleachBit does, and section 12 adds Windows Update and system temp from an elevated run. The [sections page](../sections.md) lists every path.
+Sections 7 to 10 clear caches and temp files, and section 12 adds Windows Update and system temp from an elevated run. The [sections page](../sections.md) lists every path.
 
-BleachBit keeps these:
+windowsweep does none of these, so keep BleachBit for any you use:
 
-- Cookies, history, saved passwords and browser traces. windowsweep leaves them alone in every browser profile.
-- Shredding, free-space wiping, Linux and your CleanerML rules.
+- Clearing cookies, history, saved passwords and other browser traces. windowsweep leaves them alone in every profile.
+- Shredding files, wiping free space, or running on Linux.
+- Cleaning rules you wrote yourself. windowsweep's paths are fixed.
 
-## Start where BleachBit stops
+## Start with what removed programs left
 
 1. Ask what removed programs left in AppData. The dry-run lists folders no installed program claims and removes nothing:
 
@@ -49,27 +54,10 @@ BleachBit can stay on cache duty. If you would rather windowsweep took that too,
 
 The [desktop app](../desktop.md) drives the same engine and is where run history syncs. Its real runs count against your plan's allowance; a dry-run or the command line never does. The [safety model](../safety-model.md) has the paths every run refuses.
 
-## BleachBit's price, 7 November 2026
+## What BleachBit costs
 
-From BleachBit's own page that day. [Open BleachBit's site](https://www.bleachbit.org/) to see it as it stands now.
+<RivalPrices slug="bleachbit" />
 
-| Plan | Price | Terms | Where it was read |
-|---|---|---|---|
-| BleachBit | $0 | The page says 100% free forever, GPLv3 | [Source](https://www.bleachbit.org/), read 7 November 2026 |
+## What each one does
 
-windowsweep's prices and its Free plan's run limit: the [pricing page](https://windowsweep.aoneahsan.com/pricing).
-
-## Job by job
-
-| The job | BleachBit | windowsweep |
-|---|---|---|
-| Clears browser and app caches | Yes ([source](https://www.bleachbit.org/)) | Yes |
-| Clears log files | Yes ([source](https://www.bleachbit.org/)) | Yes |
-| Clears tracking cookies | Yes ([source](https://www.bleachbit.org/)) | No |
-| Finds folders left by removed software | Not stated on the pages we checked | Yes |
-| Uninstalls programs | Not stated on the pages we checked | Yes |
-| Free to use | Yes ([source](https://www.bleachbit.org/)) | Yes |
-| Open source | Yes ([source](https://www.bleachbit.org/)) | Yes |
-| States no third-party ads or bundled offers | Yes ([source](https://www.bleachbit.org/)) | Yes |
-
-Two rows read "Not stated on the pages we checked": BleachBit's page was silent on them, which is not the same as no. On the website: [BleachBit and windowsweep](https://windowsweep.aoneahsan.com/compare/bleachbit).
+<RivalJobs slug="bleachbit" />

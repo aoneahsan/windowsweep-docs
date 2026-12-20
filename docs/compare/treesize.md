@@ -6,22 +6,23 @@ topics: [compare, moving]
 
 # Moving from TreeSize
 
-**Last checked 7 November 2026.** TreeSize is a disk space manager from JAM Software, in Free, Personal and Professional editions, and it lets you delete and act on files in bulk inside the folder view. windowsweep only touches paths it has declared, and refuses the protected ones.
+<RivalIntro slug="treesize" />
 
-These are different tools, and you may want both. TreeSize suits sorting files by size, age or type, moving or deleting them in bulk, and in the Professional edition scanning servers and network shares on a schedule. windowsweep suits a cleaner that already knows the cache, log and leftover paths, refuses the protected ones, and reports the bytes each section reclaimed.
+These are different tools, and you may want both. windowsweep only touches paths it has declared, and refuses the protected ones.
+
+## Which one to pick
+
+<RivalChoice slug="treesize" />
 
 ## What changes hands
 
 Sections 7 to 10 remove caches and temp files from declared paths. Section 19 offers large or old files from Downloads and folders you add, and they go to the Recycle Bin. See the [sections page](../sections.md) for each path.
 
-TreeSize stays in charge of:
-
-- Bulk moves, sorting by age or type, and in the Professional edition, server and network-share scans. windowsweep scans none of those.
-- Tracking cookies are left alone by windowsweep as well.
+windowsweep doesn't move files, sort them by type or scan servers and network shares. It leaves tracking cookies alone as well.
 
 ## From hunting cache folders by hand
 
-1. Print the list you used to build in TreeSize. This shows every path each section can reach on your machine, then the protected ones:
+1. Print the list instead of building it by hand. This shows every path each section can reach on your machine, then the protected ones:
 
    ```powershell
    npx windowsweep --list-targets
@@ -43,23 +44,10 @@ TreeSize stays in charge of:
 
 The [desktop app](../desktop.md) gives the same engine a window. Real runs in it count against your plan's allowance; dry-runs and the command line do not. The [safety model](../safety-model.md) sets out every refusal.
 
-## JAM Software's prices, 7 November 2026
+## What TreeSize costs
 
-Read from JAM Software's pages that day. A perpetual licence is offered beside the subscription, so [open TreeSize's site](https://www.jam-software.com/treesize) to compare them.
+<RivalPrices slug="treesize" />
 
-| Plan | Price | Terms | Where it was read |
-|---|---|---|---|
-| TreeSize Free | $0 | For private use in a non-commercial environment | [Source](https://www.jam-software.com/treesize_free), read 7 November 2026 |
-| TreeSize Personal, single licence | $25.20 a year | Subscription, annual billing; a perpetual model is also offered | [Source](https://customers.jam-software.de/prices.php?language=EN&article_no=90), read 7 November 2026 |
+## What each one does
 
-What windowsweep costs, Free plan run limit included, is on the [pricing page](https://windowsweep.aoneahsan.com/pricing).
-
-## What TreeSize's pages state
-
-They describe a disk space manager, and of the eight cleaner rows compared here they confirm only the free edition. They did not say whether TreeSize clears caches, logs or tracking cookies, finds folders left by removed software, uninstalls programs, is open source, or comes without third-party ads or bundled offers. Those rows are hidden; a page's silence is not a no.
-
-| The job | TreeSize | windowsweep |
-|---|---|---|
-| Free to use | Yes ([source](https://www.jam-software.com/treesize_free)) | Yes |
-
-Side by side on the website: [TreeSize and windowsweep](https://windowsweep.aoneahsan.com/compare/treesize).
+<RivalJobs slug="treesize" />

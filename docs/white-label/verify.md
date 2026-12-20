@@ -22,4 +22,17 @@ A website that offers a branded build can serve a licence file at:
 
 The licensing service reads that file over HTTPS and checks the key it names against the website's own domain. The file names the product, the key, the holder, the domain, a link back to the verify page and the issue date. The windowsweep team adds it when it publishes your build; you do not write it.
 
+## What each answer means
+
+| Answer | What to do |
+|---|---|
+| Valid | The holder may offer the groups shown, on the domains shown, until the date shown |
+| Issued and still being set up | The licence is real, and its first build is not out yet |
+| Revoked | The holder no longer has a licence; ask them before you install a branded build |
+| Not found | Check the key for a typing mistake, then ask the seller which website their licence names |
+
+A licence answer is about the holder, not about one file. To check a desktop installer, compare its SHA-256 checksum with the one published beside it on the release page. To check the command line, run its `--self-test`, which tries the guards the [safety model](../safety-model.md) describes on that machine.
+
+## What your users' machines send
+
 The command-line tool and the desktop installers do not contact the licensing service. The check is something a person runs, not something your users' machines do.

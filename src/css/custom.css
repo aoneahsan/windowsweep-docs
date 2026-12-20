@@ -102,6 +102,21 @@
   text-underline-offset: 0.15em;
 }
 
+/* The footer is slate (#303846) in both themes, so it can't take the page's link green: in light mode
+   that is #4d7c0f, 2.36:1 on slate. It gets its own lime, 7.83:1, for the links in the copyright
+   lines and for a column link under the pointer or keyboard focus. Those links sit inside sentences,
+   so they are underlined as well (WCAG 1.4.1). */
+.footer--dark {
+  --ww-footer-link: #a3e635;
+  --ifm-footer-link-hover-color: var(--ww-footer-link);
+}
+
+.footer--dark .footer__copyright a {
+  color: var(--ww-footer-link);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
 /* Long absolute paths must wrap rather than push the layout sideways. */
 .markdown p code,
 .markdown li code {

@@ -1,0 +1,160 @@
+/*
+ * The band sits between the page and the dark footer, on its own ground. It therefore sets its own text,
+ * link and rule colours in both appearances instead of inheriting the page's. Contrast on the ground:
+ * light ink 14.6:1, muted 7.4:1, link 6.9:1; dark ink 13.4:1, muted 9.2:1, link 11.6:1.
+ */
+.band {
+  --band-ground: #eef4e2;
+  --band-ink: #1c2412;
+  --band-muted: #47533a;
+  --band-link: #3b600b;
+  --band-rule: #8fa872;
+  padding-block: 2.75rem;
+  color: var(--band-ink);
+  background: var(--band-ground);
+}
+
+[data-theme='dark'] .band {
+  --band-ground: #1a2211;
+  --band-ink: #eaf2dc;
+  --band-muted: #c2cfad;
+  --band-link: #a3e635;
+  --band-rule: #5d7440;
+}
+
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  margin-block-end: 1.5rem;
+}
+
+.title {
+  margin: 0 0 0.35rem;
+  font-size: 1.5rem;
+  color: var(--band-ink);
+}
+
+.lead {
+  max-width: 40rem;
+  margin: 0;
+  color: var(--band-muted);
+}
+
+.controls {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.controls button {
+  display: grid;
+  place-items: center;
+  inline-size: 44px;
+  block-size: 44px;
+  padding: 0;
+  color: var(--band-ink);
+  cursor: pointer;
+  background: transparent;
+  border: 1px solid var(--band-rule);
+  border-radius: var(--ifm-global-radius);
+}
+
+.controls button:hover {
+  color: var(--band-ground);
+  background: var(--band-link);
+}
+
+/* `position: relative` keeps each link's hidden new-tab hint inside the row; those hints are positioned
+   and would otherwise widen the whole page. */
+.row {
+  position: relative;
+  display: grid;
+  grid-template-rows: repeat(3, auto);
+  grid-auto-flow: column;
+  grid-auto-columns: min(88%, 24rem);
+  gap: 0 2rem;
+  padding: 4px;
+  margin: -4px;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  list-style: none;
+  scroll-snap-type: inline mandatory;
+  scrollbar-width: thin;
+  scrollbar-color: var(--band-rule) transparent;
+}
+
+/* Number, mark, words: the line of a section list in a scan. */
+.item {
+  display: grid;
+  grid-template-columns: 1.75rem 2rem minmax(0, 1fr);
+  column-gap: 0.85rem;
+  align-content: start;
+  padding-block: 1rem;
+  border-block-start: 1px solid var(--band-rule);
+  scroll-margin-inline-start: 4px;
+  scroll-snap-align: start;
+}
+
+.number {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.85rem;
+  line-height: 2rem;
+  color: var(--band-muted);
+}
+
+/* Some marks were drawn for light pages, so each sits on white in both appearances. */
+.item img {
+  box-sizing: border-box;
+  inline-size: 2rem;
+  block-size: 2rem;
+  padding: 3px;
+  object-fit: contain;
+  background: #fff;
+  border-radius: var(--ifm-global-radius);
+}
+
+.item p {
+  grid-column: 3;
+  margin: 0;
+}
+
+.item .name {
+  font-weight: 700;
+  line-height: 2rem;
+}
+
+.item .line {
+  font-size: 0.95rem;
+  color: var(--band-muted);
+}
+
+.band a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  font-weight: 600;
+  color: var(--band-link);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.band a:hover {
+  color: var(--band-ink);
+}
+
+.band :is(a, button, ol):focus-visible {
+  outline: 3px solid var(--band-link);
+  outline-offset: 2px;
+}
+
+.all {
+  margin-block-start: 0.75rem;
+}
+
+@media (min-width: 997px) {
+  .row {
+    grid-auto-columns: calc((100% - 4rem) / 3);
+  }
+}

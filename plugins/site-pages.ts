@@ -4,6 +4,7 @@ import path from 'node:path';
 import type { BlogContent } from '@docusaurus/plugin-content-blog';
 import type { LoadContext, Plugin, RouteConfig } from '@docusaurus/types';
 import sidebars from '../sidebars';
+import comparison from '../src/data/competitors.json';
 
 /**
  * Docusaurus writes every route module's path into the client bundle, so the absolute path createData returns
@@ -89,6 +90,11 @@ function blogPosts(blog: BlogContent | undefined): FeedPost[] {
 
 const SITEMAP_PAGE = 'src/components/SitemapPage/index.tsx';
 const FEED_PAGE = 'src/components/FeedPage/index.tsx';
+
+/** The routes whose words live in a data file as well as in their own source. */
+const DATA_PAGES: ReadonlyMap<string, readonly string[]> = new Map([
+  ['/ecosystem', ['src/data/ecosystem.json']],
+]);
 
 /** Today in the local time zone, the zone `git log --format=%cs` reports a commit date in. */
 function localToday(): string {
@@ -192,6 +198,25 @@ const WEBSITE_CARD: SitemapCard = {
   external: true,
 };
 
+/** The two pages under src/pages, which no sidebar lists. */
+const PAGE_CARDS: SitemapCard[] = [
+  {
+    title: 'Get windowsweep',
+    description:
+      'The Windows installer, the npm package, the website and these docs, with a link to each.',
+    permalink: '/apps',
+    tags: ['download'],
+    keywords: ['install', 'npm', 'desktop', 'installer'],
+  },
+  {
+    title: 'More from Zaions',
+    description: 'The other products from the people behind windowsweep, with their documentation.',
+    permalink: '/ecosystem',
+    tags: ['zaions'],
+    keywords: ['macleanup', 'linux-cleanup', 'mac', 'linux', 'products'],
+  },
+];
+
 const ROBOTS_META = /<meta[^>]*name=["']?robots["']?[^>]*>/g;
 
 /**
@@ -280,6 +305,7 @@ export default function sitePages(context: LoadContext): Plugin<Release[]> {
             tags: ['releases', 'rss'],
             keywords: ['changelog', 'updates', 'version'],
           },
+          ...PAGE_CARDS,
           WEBSITE_CARD,
         ],
       });
@@ -410,6 +436,15 @@ export async function createSitemapItems<T extends SitemapItem>(params: {
     if (source && !byPath.has(routeKey(route.path)))
       byPath.set(routeKey(route.path), fileDate(source));
   }
+  // A page drawn from a data file changes when that file does.
+  for (const [route, data] of DATA_PAGES) {
+    byPath.set(route, newest([byPath.get(route), ...data.map(fileDate)]) ?? '');
+  }
+  // A compare guide prints the facts file, so a later check of those facts is a change to the guide.
+  for (const { slug: tool, lastChecked } of comparison.competitors) {
+    byPath.set(`/compare/${tool}`, newest([byPath.get(`/compare/${tool}`), lastChecked]) ?? '');
+  }
+  byPath.set('/compare', newest([byPath.get('/compare'), comparison.lastChecked]) ?? '');
   const docDates = [...byPath.values()];
   byPath.set('/feed', newest([fileDate(CHANGELOG), fileDate(FEED_PAGE)]) ?? '');
   // The blog's own page lists its posts, so it takes the newest of their dates (each post is dated by its file).

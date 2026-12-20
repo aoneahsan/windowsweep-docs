@@ -1,0 +1,270 @@
+{
+  "_note": "Every other Zaions product, as this site shows it. Names, addresses and logos are vendored from the product roster; each line is written for this site and used on no other. Main products first, in the order their maker set, then the rest by id.",
+  "lastChecked": "2026-12-20",
+  "products": [
+    {
+      "id": "rentparty",
+      "name": "Rent Party",
+      "visitName": "Rent Party",
+      "kind": "Web app",
+      "url": "https://rentparty.aoneahsan.com/",
+      "docsUrl": "https://rentparty-docs.aoneahsan.com/",
+      "logo": "/img/ecosystem/rentparty.svg",
+      "mainOrder": 1,
+      "line": "Buy streets and collect rent with whoever is around. Short of players? CPU characters take the empty seats."
+    },
+    {
+      "id": "lifewell",
+      "name": "LifeWell",
+      "visitName": "LifeWell",
+      "kind": "Web app",
+      "url": "https://lifewell.aoneahsan.com/",
+      "docsUrl": "https://lifewell-docs.aoneahsan.com/",
+      "logo": "/img/ecosystem/lifewell.svg",
+      "mainOrder": 2,
+      "line": "Notes and photos sit under the people and the days they belong to, on the web and on Android."
+    },
+    {
+      "id": "native-update",
+      "name": "Native Update",
+      "visitName": "Native Update",
+      "kind": "Developer service",
+      "url": "https://nativeupdate.aoneahsan.com/",
+      "docsUrl": "https://nativeupdate-docs.aoneahsan.com/",
+      "logo": "/img/ecosystem/native-update.svg",
+      "mainOrder": 3,
+      "line": "Sends a new web bundle to installed Capacitor apps. Flutter and React Native have SDKs of their own."
+    },
+    {
+      "id": "aoneahsan-portfolio",
+      "name": "Ahsan Mahmood",
+      "visitName": "aoneahsan.com",
+      "kind": "Developer",
+      "url": "https://aoneahsan.com/",
+      "docsUrl": "https://docs.aoneahsan.com/",
+      "logo": "/img/ecosystem/aoneahsan-portfolio.svg",
+      "mainOrder": 4,
+      "line": "The developer who maintains windowsweep, based in Lahore. Nine engineering services, 25 npm packages and thirty days of free fixes after a job."
+    },
+    {
+      "id": "labflow",
+      "name": "LabFlow",
+      "visitName": "LabFlow",
+      "kind": "Web app",
+      "url": "https://labflow.aoneahsan.com/",
+      "docsUrl": "https://labflow-docs.aoneahsan.com/",
+      "logo": "/img/ecosystem/labflow.svg",
+      "mainOrder": 5,
+      "line": "Patients, orders, samples and results for a diagnostic lab, with billing, inventory and quality control beside them."
+    },
+    {
+      "id": "video-controls-plus",
+      "name": "Video Controls Plus",
+      "visitName": "Video Controls Plus",
+      "kind": "Browser extension",
+      "url": "https://vcpeai.aoneahsan.com/",
+      "docsUrl": "https://vcpeai-docs.aoneahsan.com/",
+      "logo": "/img/ecosystem/video-controls-plus.svg",
+      "mainOrder": 6,
+      "line": "Screenshots, timestamped notes and more than 40 shortcuts for any HTML5 video, with audio boosted up to 400%."
+    },
+    {
+      "id": "ztools",
+      "name": "ZTools",
+      "visitName": "ZTools",
+      "kind": "Web app",
+      "url": "https://ztools.zaions.com/",
+      "docsUrl": "https://ztools-docs.zaions.com/",
+      "logo": "/img/ecosystem/ztools.svg",
+      "mainOrder": 7,
+      "line": "Format a file, convert it, encode a string or pick an item from a list at random: small jobs on one website."
+    },
+    {
+      "id": "achat",
+      "name": "AchatAI",
+      "visitName": "AchatAI",
+      "kind": "Web app",
+      "url": "https://achat.aoneahsan.com/",
+      "docsUrl": "https://achat-docs.aoneahsan.com/",
+      "logo": "/img/ecosystem/achat.svg",
+      "mainOrder": 9,
+      "line": "Anonymous rooms need no account. Everything else is a chat with people you chose, on the web and Android."
+    },
+    {
+      "id": "clearhire",
+      "name": "ClearHire",
+      "visitName": "ClearHire",
+      "kind": "Web app",
+      "url": "https://clearhire.aoneahsan.com/",
+      "docsUrl": "https://clearhire-docs.aoneahsan.com/",
+      "logo": "/img/ecosystem/clearhire.svg",
+      "mainOrder": 10,
+      "line": "Build a resume, export it as PDF or DOCX and keep track of where you sent it."
+    },
+    {
+      "id": "netcage",
+      "name": "NetCage",
+      "visitName": "NetCage",
+      "kind": "Android app",
+      "url": "https://netcage.aoneahsan.com/",
+      "docsUrl": "https://netcage-docs.aoneahsan.com/",
+      "logo": "/img/ecosystem/netcage.svg",
+      "mainOrder": 11,
+      "line": "Group Android apps into a profile, then refuse them a connection on the days and hours you set."
+    },
+    {
+      "id": "habitforge",
+      "name": "HabitForge",
+      "visitName": "HabitForge",
+      "kind": "Web app",
+      "url": "https://habitforge.aoneahsan.com/",
+      "docsUrl": "https://habitforge-docs.aoneahsan.com/",
+      "logo": "/img/ecosystem/habitforge.svg",
+      "mainOrder": 12,
+      "line": "Keep a habit alone or with friends, through challenges and a leaderboard you are free to leave."
+    },
+    {
+      "id": "empora",
+      "name": "Empora",
+      "visitName": "Empora",
+      "kind": "WordPress plugin",
+      "url": "https://empora.aoneahsan.com/",
+      "docsUrl": "https://empora-docs.aoneahsan.com/",
+      "logo": "/img/ecosystem/empora.svg",
+      "mainOrder": 13,
+      "line": "Store modules for WooCommerce in a single plugin, with licences handled on a separate web dashboard."
+    },
+    {
+      "id": "trizlink",
+      "name": "Trizlink",
+      "visitName": "Trizlink",
+      "kind": "Web app",
+      "url": "https://trizlink.com/",
+      "docsUrl": "https://docs.trizlink.com/",
+      "logo": "/img/ecosystem/trizlink.svg",
+      "mainOrder": 14,
+      "line": "Link-in-bio pages and short links with a slug you choose, each link with a QR code and a click count."
+    },
+    {
+      "id": "callvault",
+      "name": "CallVault",
+      "visitName": "CallVault",
+      "kind": "Android app",
+      "url": "https://callvault.aoneahsan.com/",
+      "docsUrl": "https://callvault-docs.aoneahsan.com/",
+      "logo": "/img/ecosystem/callvault.svg",
+      "mainOrder": 15,
+      "line": "Records Android calls through whatever audio source the phone allows, then plays, searches and exports them."
+    },
+    {
+      "id": "pregnancypal",
+      "name": "PregnancyPal",
+      "visitName": "PregnancyPal",
+      "kind": "Web app",
+      "url": "https://pregnancypal.aoneahsan.com/",
+      "docsUrl": "https://pregnancypal-docs.aoneahsan.com/",
+      "logo": "/img/ecosystem/pregnancypal.svg",
+      "mainOrder": 16,
+      "line": "Nutrition and exercise for each week of a pregnancy, and a one-page report for the doctor on the Plus and Family plans."
+    },
+    {
+      "id": "tilawah",
+      "name": "Tilawah",
+      "visitName": "Tilawah",
+      "kind": "Web app",
+      "url": "https://tilawah.aoneahsan.com/",
+      "docsUrl": null,
+      "logo": "/img/ecosystem/tilawah.svg",
+      "mainOrder": 17,
+      "line": "Self-paced lessons in Tajweed and Tafseer that keep track of how far you have come."
+    },
+    {
+      "id": "macleanup",
+      "name": "macleanup",
+      "visitName": "macleanup",
+      "kind": "Desktop app and command line",
+      "url": "https://macleanup.aoneahsan.com/",
+      "docsUrl": null,
+      "logo": "/img/ecosystem/macleanup.svg",
+      "mainOrder": 18,
+      "line": "Also look after a Mac? Its sections are numbered too, and the ones that delete files ask first by default."
+    },
+    {
+      "id": "linux-cleanup",
+      "name": "linux-cleanup",
+      "visitName": "linux-cleanup",
+      "kind": "Desktop app and command line",
+      "url": "https://linux-cleanup.aoneahsan.com/",
+      "docsUrl": "https://linux-cleanup-docs.aoneahsan.com/",
+      "logo": "/img/ecosystem/linux-cleanup.svg",
+      "mainOrder": 19,
+      "line": "For the Linux machine beside your Windows one: npx, an AppImage or a .deb, with a scan that never deletes."
+    },
+    {
+      "id": "waylock",
+      "name": "Waylock",
+      "visitName": "Waylock",
+      "kind": "Android app",
+      "url": "https://waylock.aoneahsan.com/",
+      "docsUrl": "https://waylock-docs.aoneahsan.com/",
+      "logo": "/img/ecosystem/waylock.svg",
+      "mainOrder": 20,
+      "line": "An Android route planner still in internal testing. Today it orders your stops and hands them to Google Maps."
+    },
+    {
+      "id": "capacitor-auth-manager",
+      "name": "Capacitor Auth Manager",
+      "visitName": "Capacitor Auth Manager",
+      "kind": "Developer package",
+      "url": "https://www.npmjs.com/package/capacitor-auth-manager",
+      "docsUrl": "https://capacitor-auth-manager-docs.aoneahsan.com/",
+      "logo": "/img/ecosystem/capacitor-auth-manager.svg",
+      "mainOrder": null,
+      "line": "Adds Google sign-in to a Capacitor project without pulling in Firebase."
+    },
+    {
+      "id": "eatthis",
+      "name": "Eat This",
+      "visitName": "Eat This",
+      "kind": "Android app",
+      "url": "https://eatthis.aoneahsan.com/",
+      "docsUrl": "https://eatthis-docs.aoneahsan.com/",
+      "logo": "/img/ecosystem/eatthis.svg",
+      "mainOrder": null,
+      "line": "Start from a nutrient, a feeling or the hour, and it suggests food with the amount in one serving."
+    },
+    {
+      "id": "slackvault",
+      "name": "SlackVault",
+      "visitName": "SlackVault",
+      "kind": "Browser extension",
+      "url": "https://slackvault.aoneahsan.com/",
+      "docsUrl": "https://slackvault-docs.aoneahsan.com/",
+      "logo": "/img/ecosystem/slackvault.svg",
+      "mainOrder": null,
+      "line": "Export a Slack channel or the whole archive as JSON, CSV, HTML or Markdown. It syncs every 15 minutes while the browser is open."
+    },
+    {
+      "id": "smsapp",
+      "name": "SMS App",
+      "visitName": "SMS App",
+      "kind": "Android app",
+      "url": "https://smsapp.aoneahsan.com/",
+      "docsUrl": "https://smsapp-docs.aoneahsan.com/",
+      "logo": "/img/ecosystem/smsapp.svg",
+      "mainOrder": null,
+      "line": "Build a text-message job from contacts, a CSV file or typed numbers, then pause, resume or cancel it as it sends."
+    },
+    {
+      "id": "strata-storage",
+      "name": "Strata Storage",
+      "visitName": "Strata Storage",
+      "kind": "Developer package",
+      "url": "https://stratastorage.aoneahsan.com/",
+      "docsUrl": "https://stratastorage-docs.aoneahsan.com/",
+      "logo": "/img/ecosystem/strata-storage.svg",
+      "mainOrder": null,
+      "line": "Keeps secure values in the iOS Keychain or Android's encrypted preferences, behind the interface that also reads localStorage."
+    }
+  ]
+}

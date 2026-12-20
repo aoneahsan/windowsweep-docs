@@ -15,4 +15,25 @@ topics: [white-label, licensing, setup]
    - the GitHub account or organisation the installers are published from.
 4. **The first builds go out.** The first branded builds are published under your name. The six months of updates count from the purchase date, not from this step.
 
+## Try the engine before you pay
+
+Everything you would be licensing can be run today, under windowsweep's own name:
+
+```powershell
+npx windowsweep --self-test
+npx windowsweep --scan
+npx windowsweep --dry-run --all --yes
+```
+
+The first proves the guards on your machine, the second measures what is there, and the third rehearses the safe batch. None of them removes a file of yours. For the desktop group, install the [desktop app](../desktop.md) as well and take its [walkthrough](../desktop-tours.md).
+
+## Check the first build before you announce it
+
+- Run the same three commands with your own package name. `--version` should print the version you were told to expect.
+- Run `--list-targets` and read the protected list. It must match the one in the [safety model](../safety-model.md#never-touched).
+- Install the desktop build on a machine that has never had it, so you see the SmartScreen warning your customers will see.
+- Look your key up on the [verify page](./verify.md).
+
+## Anything the licence leaves out
+
 If your build needs something the licence does not cover, describe it on the [custom work page](https://windowsweep.aoneahsan.com/white-label/custom-work). It is quoted separately.

@@ -3,6 +3,30 @@
 Newest first. One section per issue. `live-verified` is ours; `indexed` belongs to Google and is never claimed here.
 This folder sits under `docs/` and is excluded from the published site (`docusaurus.config.ts`, `exclude`).
 
+## windowsweep-docs#1 — home strength, compare, white-label, other pages, (A) and (B) · 2026-12-20
+
+Status: **built and contract-verified, pending deploy**. Live proof is owed on every row.
+
+| Box | Was | Now (file) | Contract check (proved on a planted defect) | Live proof |
+|---|---|---|---|---|
+| Docs home strength, (A) a home of its own | 652 words that opened like the product page; two questions; a 77-character title | `docs/intro.md`: introduction, five-step "Start here", ten "Popular guides", five questions with FAQPage, the free command line as an Offer, links to the website, plans and download | `plugins/seo-contract-home.mts`: lengths and counts, FAQPage equal to the visible text, nothing hidden, last-updated date | pending deploy |
+| 13 compare pages | Prices, dates and claims typed into each guide | `src/components/RivalFacts`, `src/data/competitors.json`, `plugins/comparison-data.mts`: what the tool is, which one to pick, checked date, sourced prices and jobs, all from one file | `plugins/seo-contract-links.mts` `compareProblems`: date, source, nofollow, no typed price, date or address | pending deploy |
+| 6 white-label pages | 152 to 270 words | `docs/white-label/*.md`: the sections a customer asks about, first run, trying the engine first, checking a build, what each verify answer means, four more questions | FAQPage on the questions page, unique title and description | pending deploy |
+| 13 other pages | One or no in-text link to most of them | `src/data/related.ts`, `src/theme/DocItem/Footer`: "Read next" under each page; the mirrored text is unchanged | `inboundProblems`: two other pages link to every page | pending deploy |
+| (B) product band and `/ecosystem` | Neither existed | `src/components/MoreFromZaions`, `src/pages/ecosystem.tsx`, `src/data/ecosystem.json`: 19 main products above the footer, 24 on the page | `showcaseProblems`: order, followed links, every line served, never windowsweep | pending deploy |
+| Rival facts a month old | All 13 tools last checked 7 November 2026 | Every tool's own pages read again on 20 December 2026. `src/data/competitors.json` written again by `yarn compare:data`: Revo Uninstaller Pro $12.47 and Pro Portable $14.97 a year under a holiday banner (were $24.95 and $29.95), Advanced SystemCare's struck-through price $29.99 (was $39.95), Avast Cleanup now named as deleting browser cookies. `docs/compare/avast-cleanup.md:21` says so in a sentence. No other guide typed a fact that changed | `comparisonProblems` passes on the new copy (13 tools, checked 2026-12-20); `yarn typecheck` passes. The built-page contract was not run, because no build was made | pending deploy |
+| Footer links too dark to read | The links in the copyright lines were the page's green, #4d7c0f on slate #303846, 2.36:1 in the light theme | `src/css/custom.css:109`: the footer has its own lime, #a3e635, 7.83:1 on the slate in both themes, with an underline. A column link takes the same lime under the pointer | None. Contrast worked out from the two colours; not looked at in a browser | pending deploy |
+
+Also: a followed link to the windowsweep project page in the footer; titles at most 70 characters and unique.
+Overruled by owner law, as before: no white-label or compare page is noindexed or dropped from the sitemap.
+
+### Pending
+
+| What | Why | Next action |
+|---|---|---|
+| Publish, render at 1440 and 390, live proof, IndexNow | Not part of this pass | Publish `build/`, then run the checks above on the live host |
+| Indexing | Google decides | Request indexing for `/` after the publish |
+
 ## windowsweep-docs#1 — [SEO][URGENT][PENDING] URL-level indexing + AEO fix list (audit 2026-11-27) · 2026-11-27 · commit `6e109d9`
 
 Deployed and live-verified 2026-11-27 (gh-pages ec66f21); IndexNow 200 for every sitemap URL. Google outcome pending.

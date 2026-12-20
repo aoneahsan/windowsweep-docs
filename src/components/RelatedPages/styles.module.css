@@ -1,0 +1,24 @@
+.related {
+  margin-block-start: 2.5rem;
+  padding-block-start: 1.25rem;
+  border-block-start: 1px solid var(--ifm-color-emphasis-200);
+}
+
+.title {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+}
+
+.related ul {
+  padding-inline-start: 1.25rem;
+  margin: 0;
+}
+
+.related li {
+  padding-block: 0.2rem;
+}
+
+[data-theme='dark'] .related a {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}

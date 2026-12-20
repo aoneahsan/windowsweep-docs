@@ -17,7 +17,8 @@ type HastNode = {
 /* Link law (owner, 2026-11-25): every product, docs site and service of his lives on one of these, and
    zaions.com itself is his. Until 2026-11-27 zaions.com and the sibling tools' npm pages went out `nofollow`. */
 const OWNED_HOSTS = /^(?:(?:[a-z0-9-]+\.)*(?:aoneahsan\.com|zaions\.com|trizlink\.com))$/;
-const OWNED_NPM = /^\/(?:~aoneahsan|package\/(?:windowsweep|linux-cleanup|macleanup))(?:\/|$)/;
+const OWNED_NPM =
+  /^\/(?:~aoneahsan|package\/(?:windowsweep|linux-cleanup|macleanup|capacitor-auth-manager|strata-storage))(?:\/|$)/;
 
 function isOwned(url: URL): boolean {
   if (OWNED_HOSTS.test(url.hostname)) return true;

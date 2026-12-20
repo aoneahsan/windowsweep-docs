@@ -6,18 +6,19 @@ topics: [compare, moving]
 
 # Moving from Microsoft PC Manager
 
-**Last checked 7 November 2026.** Microsoft PC Manager is Microsoft's own cleanup and health app for Windows 10 and 11, installed from the Microsoft Store, with a boost button, storage management and pop-up management. It may well be all you need, and nothing here asks you to remove it.
+<RivalIntro slug="microsoft-pc-manager" />
 
-windowsweep is for a narrower want: seeing each path before it is touched, finding the folders removed programs left, and reading the source of the engine that does it. If you write code on this machine, it also reaches caches PC Manager's page does not name.
+It may well be all you need, and nothing here asks you to remove it. The steps below are for a machine you write code on, where package and build caches take the space.
+
+## Which one to pick
+
+<RivalChoice slug="microsoft-pc-manager" />
 
 ## What windowsweep adds beside it
 
 Sections 1 and 2 cover package-manager and build-tool caches, and section 8 covers desktop-app caches. Sections 23 and 27 list folders removed programs left behind. The [sections page](../sections.md) names every path.
 
-PC Manager keeps these:
-
-- The boost button, the health check and pop-up management. windowsweep has no equivalent.
-- Tracking cookies are untouched either way; windowsweep never clears them.
+windowsweep has no equivalent of a boost button, a health check or pop-up management, and it never clears tracking cookies.
 
 ## Adding the developer caches
 
@@ -43,22 +44,10 @@ PC Manager keeps these:
 
 The [desktop app](../desktop.md) runs this same engine. A real run there uses up your plan's allowance; dry-runs and the command line do not. What windowsweep will never delete is set out in the [safety model](../safety-model.md).
 
-## The price, 7 November 2026
+## What Microsoft PC Manager costs
 
-Read from Microsoft's pages that day. [Open Microsoft PC Manager's site](https://pcmanager.microsoft.com/en-us) for the current listing.
+<RivalPrices slug="microsoft-pc-manager" />
 
-| Plan | Price | Terms | Where it was read |
-|---|---|---|---|
-| Microsoft PC Manager | $0 | The Microsoft Store listing title reads Free download and install on Windows | [Source](https://apps.microsoft.com/detail/9pm860492szd), read 7 November 2026 |
+## What each one does
 
-windowsweep's plans, and how many real runs the Free plan includes: the [pricing page](https://windowsweep.aoneahsan.com/pricing).
-
-## What Microsoft's pages state
-
-Of the eight jobs compared across these guides, Microsoft's pages stated one: that PC Manager is free. They did not say whether it clears browser and app caches, log files or tracking cookies, finds folders left by removed software, uninstalls programs, is open source, or states no third-party ads or bundled offers, so those rows are hidden. Silence on a page is not a no.
-
-| The job | Microsoft PC Manager | windowsweep |
-|---|---|---|
-| Free to use | Yes ([source](https://apps.microsoft.com/detail/9pm860492szd)) | Yes |
-
-The website compares the two at [Microsoft PC Manager and windowsweep](https://windowsweep.aoneahsan.com/compare/microsoft-pc-manager).
+<RivalJobs slug="microsoft-pc-manager" />
