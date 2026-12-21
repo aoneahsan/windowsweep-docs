@@ -1,6 +1,6 @@
 ---
 title: 'Moving from Advanced SystemCare'
-description: 'What carries across from Advanced SystemCare to windowsweep, what does not, and the commands in order.'
+description: 'What carries across from Advanced SystemCare to windowsweep, what does not, what Advanced SystemCare costs on the date it was checked, and the commands.'
 topics: [compare, moving]
 ---
 

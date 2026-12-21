@@ -1,6 +1,7 @@
 ---
-title: 'Profiles'
-description: 'The named section bundles: dev, minimal, cache-only, system, deep and audit.'
+title: 'Profiles: named bundles of sections'
+sidebar_label: 'Profiles'
+description: 'The named section bundles in windowsweep: dev, minimal, cache-only, system, deep and audit, which sections each one runs, and when to reach for each of them.'
 topics: [profiles, reference]
 ---
 # Profiles

@@ -1,6 +1,6 @@
 ---
 title: 'Set up a white-label build'
-description: 'The order of work for a windowsweep white-label licence: pay or ask for a quote, receive the licence email, send your branding and accounts, then the first builds are published.'
+description: 'The order of work for a windowsweep white-label licence: pay or ask for a quote, receive the licence email, send your branding and accounts, then first builds.'
 topics: [white-label, licensing, setup]
 ---
 

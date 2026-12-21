@@ -1,6 +1,7 @@
 ---
-title: 'CLI reference'
-description: 'Every mode, option, exit code, environment variable and config key.'
+title: 'CLI reference: modes, flags and exit codes'
+sidebar_label: 'CLI reference'
+description: 'Every windowsweep mode, option, exit code, environment variable and config key, the same through npx, the global command, windowsweep.cmd and the script.'
 topics: [cli, reference, flags]
 ---
 # CLI reference

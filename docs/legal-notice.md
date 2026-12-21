@@ -1,6 +1,6 @@
 ---
 title: 'Read the policy notice'
-description: 'Where the windowsweep policy notice appears and what its two links explain.'
+description: 'Where the windowsweep policy notice appears, what its two links explain, what the website and desktop window send, and why the command line sends nothing.'
 topics: [privacy, terms, desktop]
 ---
 

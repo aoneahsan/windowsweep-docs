@@ -1,6 +1,6 @@
 ---
 title: 'Reports and logs'
-description: 'What a run writes under the data directory, the JSON report schema, the registry backups and the exports.'
+description: 'What a windowsweep run writes under the data directory: the per-run log, the JSON report schema, the registry backups, the uninstall record and the exports.'
 topics: [reports, logs, json]
 ---
 # Reports and logs

@@ -1,6 +1,6 @@
 ---
 title: 'Moving from Storage Sense'
-description: 'How windowsweep sits beside the Storage Sense built into Windows, and which sections cover other ground.'
+description: 'How windowsweep sits beside the Storage Sense built into Windows, which sections cover the caches and leftovers around it, and how to run the two together.'
 topics: [compare, moving]
 ---
 

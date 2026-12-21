@@ -13,7 +13,8 @@ topics: [windows, cleanup, cli, disk-space, overview]
 
 # windowsweep documentation
 
-windowsweep frees disk space on Windows 10 and 11. It clears caches, temp files and old tool versions, and it
+windowsweep reclaims the disk space that quietly disappears on a Windows machine: package and build caches, browser
+and app caches, Windows temp and update leftovers. It runs on Windows 10 and 11, clears old tool versions too, and
 can list programs, leftovers and large files for you to choose from. This is the manual for both ways to run it:
 the command line, which starts with `npx windowsweep`, and the desktop app, a window over the same engine.
 
@@ -76,7 +77,8 @@ Mostly no. Cleared caches are gone and get rebuilt by the programs that own them
 go to the Recycle Bin, and registry entries are exported to a file before they are removed.
 
 **Which version do these pages describe?**
-Version 1.5.0 of the command line and the desktop app. The [changelog](./changelog.md) has every release before it.
+Version 1.5.0 of the desktop app, and version 1.5.1 of the command line, whose only change from 1.5.0 is its
+README. The [changelog](./changelog.md) has every release before them.
 
 ## The rest of the manual
 

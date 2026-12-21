@@ -1,0 +1,178 @@
+{
+  "id": "windowsweep",
+  "name": "windowsweep",
+  "alternateNames": [],
+  "kind": "product",
+  "tagline": "It names every path before it touches one.",
+  "definition": "windowsweep reclaims the disk space that quietly disappears on a Windows machine: package and build caches, browser and app caches, Windows temp and update leftovers.",
+  "description": "windowsweep names every path before cleanup. Protected folders stay protected; you can scan Downloads and choose large or old files to recycle.",
+  "primaryKeyword": "windows cleanup tool",
+  "secondaryKeywords": [
+    "windows disk cleanup",
+    "clear windows cache",
+    "npx windowsweep",
+    "dry-run cleanup",
+    "windows temp files"
+  ],
+  "audience": "People on Windows 10 or 11, developers above all, who want disk space back without approving deletions they have not seen.",
+  "category": "UtilitiesApplication",
+  "platforms": ["Windows 10 (1809 and later)", "Windows 11", "Node.js command line via npx"],
+  "pages": {
+    "features": "https://windowsweep-docs.aoneahsan.com/sections/",
+    "pricing": "/pricing",
+    "download": "/download",
+    "about": "/about-developer",
+    "ecosystem": "/ecosystem",
+    "changelog": "/changelog",
+    "compare": "/compare",
+    "faq": "/#faq"
+  },
+  "pricing": [
+    {
+      "name": "Free",
+      "price": 0,
+      "currency": "USD",
+      "unit": null,
+      "includes": "All sections and every safety check; dry-runs, scans and reports unlimited; monthly real runs in the desktop app; the command line is never counted"
+    },
+    {
+      "name": "Pro",
+      "price": 4,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "No monthly limit on real runs, the weekly scheduled run, reports across machines, a history export"
+    },
+    {
+      "name": "Team",
+      "price": 3,
+      "currency": "USD",
+      "unit": "seat per month",
+      "includes": "Pro for every seat and a shared fleet report"
+    }
+  ],
+  "releaseDate": "2026-09-03",
+  "version": "1.5.1",
+  "themeColor": "#0e100b",
+  "author": {
+    "name": "Ahsan Mahmood",
+    "url": "https://aoneahsan.com",
+    "sameAs": ["https://github.com/aoneahsan", "https://www.linkedin.com/in/aoneahsan"]
+  },
+  "publisher": {
+    "name": "Zaions",
+    "url": "https://zaions.com",
+    "logo": "https://zaions.com/assets/logos/zaions-mark.png"
+  },
+  "images": {
+    "logo": "/icons/icon-512.png",
+    "og": "/og/png/site-card.png",
+    "screenshots": [
+      "/app-shots/app-home-light.png",
+      "/app-shots/app-run-light.png",
+      "/app-shots/app-sections-light.png"
+    ]
+  },
+  "alternatives": [
+    { "name": "CCleaner", "comparePath": "/compare/ccleaner", "factsCheckedOn": "2026-12-20" },
+    { "name": "BleachBit", "comparePath": "/compare/bleachbit", "factsCheckedOn": "2026-12-20" },
+    {
+      "name": "Wise Disk Cleaner",
+      "comparePath": "/compare/wise-disk-cleaner",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Glary Utilities",
+      "comparePath": "/compare/glary-utilities",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Microsoft PC Manager",
+      "comparePath": "/compare/microsoft-pc-manager",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Storage Sense",
+      "comparePath": "/compare/storage-sense",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Revo Uninstaller",
+      "comparePath": "/compare/revo-uninstaller",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Advanced SystemCare",
+      "comparePath": "/compare/advanced-systemcare",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "System Ninja",
+      "comparePath": "/compare/system-ninja",
+      "factsCheckedOn": "2026-12-20"
+    },
+    { "name": "WizTree", "comparePath": "/compare/wiztree", "factsCheckedOn": "2026-12-20" },
+    { "name": "TreeSize", "comparePath": "/compare/treesize", "factsCheckedOn": "2026-12-20" },
+    {
+      "name": "Bulk Crap Uninstaller",
+      "comparePath": "/compare/bulk-crap-uninstaller",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Avast Cleanup",
+      "comparePath": "/compare/avast-cleanup",
+      "factsCheckedOn": "2026-12-20"
+    }
+  ],
+  "facts": [
+    {
+      "label": "Price",
+      "value": "Free; Pro $4 a month; Team $3 a seat a month; the command line is never counted",
+      "source": "/pricing",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "label": "Platforms",
+      "value": "Windows 10 (1809 and later) and Windows 11; npx windowsweep or the desktop app",
+      "source": "/download",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "label": "First release",
+      "value": "1.0.0 on 2026-09-03",
+      "source": "/changelog",
+      "checkedOn": "2026-12-21"
+    },
+    { "label": "Version", "value": "1.5.1", "source": "/changelog", "checkedOn": "2026-12-21" },
+    {
+      "label": "Licence",
+      "value": "MIT",
+      "source": "https://github.com/aoneahsan/windowsweep",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "label": "Developer",
+      "value": "Ahsan Mahmood, Zaions",
+      "source": "https://aoneahsan.com",
+      "checkedOn": "2026-12-21"
+    }
+  ],
+  "related": ["macleanup", "linux-cleanup"],
+  "retired": [],
+  "privatePaths": ["/signin", "/account", "/admin", "/white-label/thank-you"],
+  "locales": ["en"],
+  "socials": [],
+  "sites": {
+    "product": {
+      "origin": "https://windowsweep.aoneahsan.com",
+      "indexNowKey": "e19e7473b199eb5a62f8a07c1d9bf012",
+      "touchIcon": "/apple-touch-icon.png"
+    },
+    "docs": {
+      "origin": "https://windowsweep-docs.aoneahsan.com",
+      "indexNowKey": "",
+      "touchIcon": "/img/apple-touch-icon.png",
+      "ecosystem": "/ecosystem/"
+    }
+  },
+  "lastReviewed": "2026-12-21"
+}

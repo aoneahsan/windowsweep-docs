@@ -1,6 +1,7 @@
 ---
-title: 'Troubleshooting'
-description: 'Symptom, cause, fix.'
+title: 'Troubleshooting: symptom, cause and fix'
+sidebar_label: 'Troubleshooting'
+description: 'Symptom, cause and fix for the messages windowsweep prints: blocked scripts, protected-path refusals, open browsers, missing admin rights and scripted runs.'
 topics: [troubleshooting]
 ---
 # Troubleshooting

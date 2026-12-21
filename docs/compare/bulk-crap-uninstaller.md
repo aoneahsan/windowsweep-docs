@@ -1,6 +1,6 @@
 ---
 title: 'Moving from Bulk Crap Uninstaller'
-description: 'What carries across from Bulk Crap Uninstaller to windowsweep, what does not, and the commands in order.'
+description: 'What carries across from Bulk Crap Uninstaller to windowsweep, what does not, what it costs on the date it was checked, and the commands in order.'
 topics: [compare, moving]
 ---
 

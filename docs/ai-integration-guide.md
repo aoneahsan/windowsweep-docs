@@ -1,6 +1,6 @@
 ---
 title: 'AI integration guide'
-description: 'How an agent or a script runs windowsweep safely - the --json contract, exit codes, what --yes never covers, and the guarantees.'
+description: 'How an agent or a script runs windowsweep safely: the --json contract, exit codes, what --yes never covers, the guarantees, and the preview before a real run.'
 topics: [automation, json, agents, reference]
 ---
 # AI integration guide

@@ -108,8 +108,14 @@ export const RELATED: Readonly<Record<string, readonly RelatedPage[]>> = {
     page('/feed', 'The same releases as a feed'),
   ],
   about: [
+    page('/about-developer', 'Ahsan Mahmood, who builds windowsweep, and its dated releases'),
     page('/ecosystem', 'Every other product from Zaions'),
     page('/white-label', 'License windowsweep for your own brand'),
     page('/legal-notice', 'Where the policies are linked'),
+  ],
+  'about-developer': [
+    page('/about', 'The windowsweep team: its channels and the sibling tools'),
+    page('/changelog', 'Every release, with what each one changed'),
+    page('/ecosystem', 'Every other product from Zaions'),
   ],
 };

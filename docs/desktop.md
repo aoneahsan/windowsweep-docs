@@ -1,6 +1,7 @@
 ---
-title: 'Desktop app'
-description: 'The windowsweep desktop window: what it adds over the command-line tool, what it collects, and the SmartScreen note on first run.'
+title: 'Desktop app: the window over the engine'
+sidebar_label: 'Desktop app'
+description: 'The windowsweep desktop window: what it adds over the command-line tool, what it does not do, what it collects and sends, and the SmartScreen note on first run.'
 topics: [desktop, tauri, privacy, install]
 ---
 

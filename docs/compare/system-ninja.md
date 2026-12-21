@@ -1,6 +1,6 @@
 ---
 title: 'Moving from System Ninja'
-description: 'What carries across from System Ninja to windowsweep, what does not, and the commands in order.'
+description: 'What carries across from System Ninja to windowsweep, what does not, what System Ninja costs on the date it was checked, and the commands for a first run.'
 topics: [compare, moving]
 ---
 

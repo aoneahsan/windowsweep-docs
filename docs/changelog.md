@@ -1,6 +1,7 @@
 ---
-title: 'Changelog'
-description: 'Every published version of windowsweep.'
+title: 'Changelog: every windowsweep release'
+sidebar_label: 'Changelog'
+description: 'Every published version of windowsweep, newest first, with its release date and what changed in the sections, the guards and the desktop app.'
 topics: [changelog, releases]
 ---
 # Changelog
@@ -13,6 +14,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ---
 
 ## [Unreleased]
+
+## [1.5.1] - 2026-11-21
+
+### Changed
+
+- README: an "Available on" table lists every place WindowSweep is released (npm, the website, the docs and the
+  desktop app), with a link to the Get WindowSweep page. No code changes.
 
 ## [1.5.0] - 2026-11-14
 

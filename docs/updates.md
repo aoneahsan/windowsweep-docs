@@ -1,6 +1,6 @@
 ---
 title: 'Install a required update'
-description: 'What a windowsweep update notice means and how to install it in the desktop app, website and docs.'
+description: 'What a windowsweep update notice means, how to install a required release in the desktop app, the website and these docs, and why the CLI never updates itself.'
 topics: [updates, desktop, troubleshooting]
 ---
 

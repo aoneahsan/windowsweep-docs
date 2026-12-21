@@ -1,6 +1,6 @@
 ---
 title: 'Moving from Avast Cleanup'
-description: 'What carries across from Avast Cleanup to windowsweep, what does not, and the commands in order.'
+description: 'What carries across from Avast Cleanup to windowsweep, what does not, what Avast Cleanup costs on the date it was checked, and the commands in order.'
 topics: [compare, moving]
 ---
 

@@ -1,6 +1,7 @@
 ---
-title: 'Sections 0-32'
-description: 'Every section: what it touches, and how it behaves in dry-run and in batch mode.'
+title: 'Sections 0-32: what each cleanup removes'
+sidebar_label: 'Sections 0-32'
+description: 'Every windowsweep section from 0 to 32: what it touches, its tier, whether it needs an administrator, and how it behaves in dry-run and in batch mode.'
 topics: [sections, reference]
 ---
 # Sections 0-32

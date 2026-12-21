@@ -61,8 +61,9 @@ export const PLATFORMS: readonly Platform[] = [
 
 export const APPS_PAGE = {
   title: 'Get windowsweep',
+  metaTitle: 'Get windowsweep: desktop app, CLI and docs',
   description:
-    'Every place windowsweep is released: the Windows desktop app, the npm CLI, the website and these docs.',
+    'Every place windowsweep is released: the Windows desktop app with its installers, the npm CLI you start with npx windowsweep, the website and these docs.',
   lead: 'The desktop app for Windows, the same engine as a CLI on npm, and these docs a tab away.',
 } as const;
 

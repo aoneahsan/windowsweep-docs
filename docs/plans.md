@@ -1,6 +1,6 @@
 ---
 title: 'Use a desktop plan'
-description: 'How real-run allowances, Pro, Team, checkout and referrals work in windowsweep.'
+description: 'How real-run allowances, Pro, Team, checkout and referrals work in the windowsweep desktop app, and why a dry-run, scan or command-line run is never counted.'
 topics: [desktop, plans, runs]
 ---
 

@@ -23,8 +23,8 @@ export default function FeedPage({ data }: Props): ReactNode {
   const posts = data.posts ?? [];
   return (
     <Layout
-      title="Release feed"
-      description="Every windowsweep release, newest first, with the date it shipped and what changed. Subscribe with the RSS feed."
+      title="Release feed: every windowsweep version"
+      description="Every windowsweep release, newest first, with the date it shipped and a short list of what changed. Subscribe in any feed reader with the RSS file at /feed.xml."
     >
       <main className="container margin-vert--lg">
         <h1>Release feed</h1>

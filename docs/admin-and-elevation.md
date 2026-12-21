@@ -1,6 +1,6 @@
 ---
 title: 'Admin sections and elevation'
-description: 'Sections 12-16, 20, 27 and 29, the elevated parts of 26, 30 and 31, how --elevate works, and the hibernation decision.'
+description: 'Sections 12-16, 20, 27 and 29, the elevated parts of 26, 30 and 31, how --elevate works, why no password is asked for, and the hibernation decision.'
 topics: [admin, elevation, uac]
 ---
 # Admin sections and elevation

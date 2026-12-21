@@ -1,0 +1,56 @@
+{
+  "project": "windowsweep",
+  "note": "Pages outside windowsweep-docs.aoneahsan.com that link to it. `live` means the link was read in the page's HTML on `checked`. Nothing here is bought or exchanged.",
+  "links": [
+    {
+      "source": "https://windowsweep.aoneahsan.com/",
+      "target": "https://windowsweep-docs.aoneahsan.com",
+      "rel": "follow",
+      "status": "live",
+      "checked": "2026-12-21"
+    },
+    {
+      "source": "https://aoneahsan.com/",
+      "target": "https://windowsweep-docs.aoneahsan.com",
+      "rel": "follow",
+      "status": "live",
+      "checked": "2026-12-21"
+    },
+    {
+      "source": "https://aoneahsan.com/ecosystem/windowsweep",
+      "target": "https://windowsweep-docs.aoneahsan.com",
+      "rel": "follow",
+      "status": "live",
+      "checked": "2026-12-21"
+    },
+    {
+      "source": "https://github.com/aoneahsan/windowsweep",
+      "target": "https://windowsweep-docs.aoneahsan.com/",
+      "rel": "nofollow",
+      "status": "live",
+      "checked": "2026-12-21"
+    },
+    {
+      "source": "https://github.com/aoneahsan/windowsweep-docs",
+      "target": "https://windowsweep-docs.aoneahsan.com",
+      "rel": "nofollow",
+      "status": "live",
+      "checked": "2026-12-21"
+    },
+    {
+      "source": "https://www.npmjs.com/package/windowsweep",
+      "target": "https://windowsweep-docs.aoneahsan.com",
+      "rel": "nofollow",
+      "status": "live",
+      "checked": "2026-12-21",
+      "readFrom": "registry.npmjs.org README (npmjs.com answers 403 to scripts)"
+    },
+    {
+      "source": "https://zaions.com",
+      "target": "https://windowsweep-docs.aoneahsan.com",
+      "rel": "follow",
+      "status": "missing",
+      "checked": "2026-12-21"
+    }
+  ]
+}

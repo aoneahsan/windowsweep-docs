@@ -1,6 +1,6 @@
 ---
 title: 'Moving from CCleaner'
-description: 'What carries across from CCleaner to windowsweep, what does not, and the commands in order.'
+description: 'What carries across from CCleaner to windowsweep, what does not, what CCleaner costs on the date it was checked, and the commands for a first run without it.'
 topics: [compare, moving]
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: 'Moving from Revo Uninstaller'
-description: 'What carries across from Revo Uninstaller to windowsweep, what does not, and the commands in order.'
+description: 'What carries across from Revo Uninstaller to windowsweep, what does not, what Revo Uninstaller costs on the date it was checked, and the commands in order.'
 topics: [compare, moving]
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: 'White-label updates and renewals'
-description: 'Six months of updates come with every windowsweep white-label licence. What an update is for each group, and how a renewal of three, six or twelve months extends them.'
+description: 'Six months of updates come with a windowsweep white-label licence: what an update is for each group, and how a three, six or twelve month renewal extends them.'
 topics: [white-label, licensing, updates]
 ---
 

@@ -1,6 +1,7 @@
 ---
-title: 'Developer mode'
-description: 'What the first question changes for package, build and test-runner caches.'
+title: 'Developer mode and the 100-day idle gate'
+sidebar_label: 'Developer mode'
+description: 'What the first question changes for package, build and test-runner caches, why the idle gate waits 100 days, and what a more aggressive clean costs you later.'
 topics: [developer-mode, caches, idle-gate]
 ---
 # Developer mode

@@ -1,6 +1,6 @@
 ---
 title: 'What a white-label licence delivers'
-description: 'Per group: the rebranded desktop installers on your GitHub Releases with their own update key, and the engine published to npm under your name. The safety model is unchanged.'
+description: 'Per group: the rebranded desktop installers on your GitHub Releases with their own update key, and the engine on npm under your name. Same safety model.'
 topics: [white-label, licensing, desktop, cli]
 ---
 

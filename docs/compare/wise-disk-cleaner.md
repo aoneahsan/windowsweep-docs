@@ -1,6 +1,6 @@
 ---
 title: 'Moving from Wise Disk Cleaner'
-description: 'What carries across from Wise Disk Cleaner to windowsweep, what does not, and the commands in order.'
+description: 'What carries across from Wise Disk Cleaner to windowsweep, what does not, what Wise Disk Cleaner costs on the date it was checked, and the commands in order.'
 topics: [compare, moving]
 ---
 

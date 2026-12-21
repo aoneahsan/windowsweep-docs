@@ -115,8 +115,8 @@ export default function SitemapPage({ data }: Props): ReactNode {
 
   return (
     <Layout
-      title="Sitemap"
-      description="Every page of the windowsweep documentation, grouped in sidebar order, with a search that tolerates typos."
+      title="Sitemap of the windowsweep documentation"
+      description="Every page of the windowsweep documentation, grouped in sidebar order, with a search that tolerates typos, plus the XML sitemap that search engines read."
     >
       <main className="container margin-vert--lg">
         <h1>Sitemap</h1>

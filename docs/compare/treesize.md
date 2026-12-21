@@ -1,6 +1,6 @@
 ---
 title: 'Moving from TreeSize'
-description: 'How windowsweep sits beside TreeSize: one manages files by size, the other removes known caches.'
+description: 'How windowsweep sits beside TreeSize: one manages files by size, the other removes known caches. What TreeSize costs, and the steps from hunting by hand.'
 topics: [compare, moving]
 ---
 

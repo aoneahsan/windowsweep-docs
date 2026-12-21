@@ -1,6 +1,6 @@
 ---
 title: 'Walk through the desktop app'
-description: 'Where the page tours and walkthrough appear, and what they leave untouched.'
+description: 'Where the page tours and the walkthrough appear in the windowsweep desktop app, how to move through them, and why no tour starts a run or changes a setting.'
 topics: [desktop, tours, quick-start]
 ---
 

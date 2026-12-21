@@ -1,6 +1,6 @@
 ---
 title: 'Moving from Microsoft PC Manager'
-description: 'How windowsweep sits beside Microsoft PC Manager, and the commands that cover what it does not name.'
+description: 'How windowsweep sits beside Microsoft PC Manager on a machine you write code on, what PC Manager costs, and the commands that cover the developer caches.'
 topics: [compare, moving]
 ---
 

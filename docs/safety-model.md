@@ -1,6 +1,7 @@
 ---
-title: 'Safety model'
-description: 'The deletion and registry chokepoints, the protected lists, the tiers, the idle gate and the dry-run guarantee.'
+title: 'Safety model: what windowsweep never deletes'
+sidebar_label: 'Safety model'
+description: 'The deletion and registry chokepoints, the protected roots and lists, the tiers, the idle gate and the dry-run guarantee that keep windowsweep off your data.'
 topics: [safety, protected-paths, dry-run]
 ---
 # Safety model

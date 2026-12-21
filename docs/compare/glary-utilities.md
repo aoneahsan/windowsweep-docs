@@ -1,6 +1,6 @@
 ---
 title: 'Moving from Glary Utilities'
-description: 'What carries across from Glary Utilities to windowsweep, what does not, and the commands in order.'
+description: 'What carries across from Glary Utilities to windowsweep, what does not, what Glary Utilities costs on the date it was checked, and the commands in order.'
 topics: [compare, moving]
 ---
 

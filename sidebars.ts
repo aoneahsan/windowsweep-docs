@@ -83,6 +83,7 @@ const sidebars: SidebarsConfig = {
     'faq',
     'changelog',
     'about',
+    'about-developer',
   ],
 };
 

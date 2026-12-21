@@ -1,6 +1,6 @@
 ---
 title: 'Moving from WizTree'
-description: 'How windowsweep sits beside WizTree: one shows where the space went, the other removes known caches.'
+description: 'How windowsweep sits beside WizTree: one shows where the space went, the other removes known caches. What WizTree costs, and the commands to run after it.'
 topics: [compare, moving]
 ---
 

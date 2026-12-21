@@ -1,6 +1,6 @@
 ---
 title: 'Moving to windowsweep'
-description: 'Step-by-step guides for moving from other Windows cleaners and disk tools, with dated prices and sources, and what to keep each one for.'
+description: 'Step-by-step guides for moving to windowsweep from other Windows cleaners and disk tools, with dated prices and their sources, and what to keep each one for.'
 topics: [compare, moving]
 ---
 

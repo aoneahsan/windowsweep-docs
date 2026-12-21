@@ -1,6 +1,6 @@
 ---
 title: 'The windowsweep team'
-description: 'Who makes windowsweep, the two sibling tools for Linux and macOS, and how to support the work.'
+description: 'Who makes windowsweep and its desktop app, where to reach the team, the sibling cleanup tools for Linux and macOS, and how to support the work.'
 topics: [about, team]
 ---
 # The windowsweep team

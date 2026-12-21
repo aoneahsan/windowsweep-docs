@@ -1,6 +1,6 @@
 ---
 title: 'White-label & licensing'
-description: 'What a managed white-label licence for windowsweep covers: the desktop app and the npm command line, rebranded, published and updated under your name. The source stays MIT.'
+description: 'What a managed white-label licence for windowsweep covers: the desktop app and the npm command line, rebranded and updated under your name. Source stays MIT.'
 topics: [white-label, licensing]
 ---
 

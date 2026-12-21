@@ -1,6 +1,6 @@
 ---
 title: 'Moving from BleachBit'
-description: 'What BleachBit users get from windowsweep, what stays with BleachBit, and the commands in order.'
+description: 'What BleachBit users get from windowsweep, what stays with BleachBit, what each one costs on the date it was checked, and the commands for a first run.'
 topics: [compare, moving]
 ---
 

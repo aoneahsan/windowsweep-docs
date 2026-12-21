@@ -1,6 +1,7 @@
 ---
-title: 'Quick start'
-description: 'Four commands, from proving the safety guards to reclaiming the space.'
+title: 'Quick start: four commands to reclaim space'
+sidebar_label: 'Quick start'
+description: 'Four windowsweep commands, from proving the safety guards on this machine to seeing what is there, rehearsing with a dry-run and reclaiming the space.'
 topics: [quick-start, dry-run, self-test]
 ---
 # Quick start
