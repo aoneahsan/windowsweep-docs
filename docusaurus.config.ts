@@ -458,7 +458,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `© ${new Date().getFullYear()} windowsweep. Built with Docusaurus. windowsweep is MIT-licensed and provided without warranty — it deletes files.<br />windowsweep is developed with love by the <a href="https://zaions.com" target="_blank" rel="noopener">Zaions team</a>, founded by <a href="https://aoneahsan.com" target="_blank" rel="noopener">Ahsan Mahmood</a>.`,
+      copyright: `© ${new Date().getFullYear()} windowsweep. Built with Docusaurus. windowsweep is MIT-licensed and provided without warranty — it deletes files.<br />windowsweep — developed with love by the <a href="https://zaions.com" target="_blank" rel="noopener">Zaions team</a>, founded by <a href="https://aoneahsan.com" target="_blank" rel="noopener">Ahsan Mahmood</a>.`,
     },
     prism: {
       theme: lightCodeTheme,

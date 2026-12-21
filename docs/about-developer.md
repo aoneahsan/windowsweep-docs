@@ -45,16 +45,17 @@ you out of every site, and that needs its own design and safety pass first.
 
 ## The dated record
 
-Each date below is a release tag or a changelog entry.
+Each date below is a release tag, a changelog entry or the commit that recorded the day.
 
 | Date | What happened |
 |---|---|
 | 3 September 2026 | windowsweep 1.0.0 on npm: 22 numbered sections, and the Windows member of the family beside macleanup and linux-cleanup. |
 | 4 September 2026 | 1.1.0: the global packages audit and orphaned application data, sections 22 and 23. |
 | 7 September 2026 | The desktop app's first release: the same engine in a window, as an installer for Windows 10 and 11. |
-| 12 September 2026 | The website and this documentation site go online. |
+| 8 September 2026 | The website goes online at windowsweep.aoneahsan.com, the same day as 1.2.0. |
+| 12 September 2026 | This documentation site is served over HTTPS at its own address, windowsweep-docs.aoneahsan.com. |
 | 3 November 2026 | 1.4.0: section 26 uninstalls the programs you pick, and the desktop app gets its Free, Pro and Team plans. |
-| 14 November 2026 | 1.5.0: Store apps join the uninstall list. |
+| 14 November 2026 | 1.5.0: Store apps join the uninstall list, and sections 30 to 32 install the Windows, driver and app updates you pick. |
 | 21 November 2026 | 1.5.1, the current release of the command line. The [changelog](./changelog.md) has every entry. |
 
 ## How it is built
