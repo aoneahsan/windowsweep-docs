@@ -5,8 +5,16 @@
     <link>https://windowsweep-docs.aoneahsan.com/feed/</link>
     <description>Every windowsweep release, newest first: the version, the date and what changed.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 14 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 21 Nov 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://windowsweep-docs.aoneahsan.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>windowsweep 1.5.1</title>
+      <link>https://windowsweep-docs.aoneahsan.com/changelog/#151---2026-11-21</link>
+      <guid isPermaLink="false">windowsweep-1.5.1</guid>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
+      <category>release</category>
+      <description>&lt;p&gt;&lt;strong&gt;Changed&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;README: an &quot;Available on&quot; table lists every place WindowSweep is released (npm, the website, the docs and the desktop app), with a link to the Get WindowSweep page. No code changes.&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>windowsweep 1.5.0</title>
       <link>https://windowsweep-docs.aoneahsan.com/changelog/#150---2026-11-14</link>

@@ -45,6 +45,7 @@ windowsweep is a Windows PowerShell 5.1 engine with a zero-dependency Node launc
 - [FAQ](https://windowsweep-docs.aoneahsan.com/faq/)
 - [Changelog](https://windowsweep-docs.aoneahsan.com/changelog/)
 - [The windowsweep team](https://windowsweep-docs.aoneahsan.com/about/): its channels, the sibling tools, how to support the work
+- [About the developer](https://windowsweep-docs.aoneahsan.com/about-developer/): Ahsan Mahmood, who builds windowsweep under Zaions, and its dated releases
 - [More from Zaions](https://windowsweep-docs.aoneahsan.com/ecosystem/): the other products from the same makers, each with its site and documentation
 
 ## Source
