@@ -84,3 +84,10 @@ curl -s $D/ | grep -o '"@id":"https://aoneahsan.com/#person"' | head -1
 curl -s $D/ | grep -c '"@type":"FAQPage"'                                                        # 1
 yarn build                                                                                       # ends in seo-contract: … passes
 ```
+
+### 2026-12-21 · seo-submit · docs
+
+- IndexNow: not sent, no key in the facts file
+- Google sitemap: sc-domain:aoneahsan.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
