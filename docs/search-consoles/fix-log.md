@@ -3,6 +3,12 @@
 Newest first. One section per issue. `live-verified` is ours; `indexed` belongs to Google and is never claimed here.
 This folder sits under `docs/` and is excluded from the published site (`docusaurus.config.ts`, `exclude`).
 
+## Lighter first load · 2026-12-23
+
+Status: pending deploy.
+
+SEO-33 and SEO-34, the speed checks. The home page's start-up script goes from 877,208 to 782,091 bytes: React sits in its own file, the code highlighter loads with the first code block, and links on screen are fetched one at a time. Long pages lay out their lower blocks as they come near, and a section link lays out the whole page first so it lands on its heading.
+
 ## windowsweep-docs#1 — home strength, compare, white-label, other pages, (A) and (B) · 2026-12-20
 
 Status: live since 2026-12-20, commit `2f7bdc9`, gh-pages `84cdd548`. Rendered at 1440 and 390; live pages match the build; IndexNow 200.

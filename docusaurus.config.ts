@@ -11,6 +11,8 @@ import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog';
 import { darkCodeTheme, lightCodeTheme } from './src/data/code-themes';
 import { OTHER_PLATFORMS } from './src/data/platforms';
 import { publisherGraph } from './src/data/publisher-graph';
+import noGlobalHighlighter from './plugins/no-global-highlighter';
+import reactApart from './plugins/react-apart';
 
 // ---------------------------------------------------------------------------
 // windowsweep — Documentation site config
@@ -305,7 +307,13 @@ const config: Config = {
   ],
 
   // /sitemap, /feed, /feed.xml, the 404 page's head and the noindex check on utility pages.
+  clientModules: [
+    './src/clientModules/quietPrefetch.ts',
+    './src/clientModules/wholePageForLinks.ts',
+  ],
   plugins: [
+    reactApart,
+    noGlobalHighlighter,
     './plugins/site-pages.ts',
     './plugins/worker-fingerprint.ts',
     ['./plugins/discovery-facts.ts', { version: TOOL_VERSION }],
