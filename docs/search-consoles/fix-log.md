@@ -5,7 +5,7 @@ This folder sits under `docs/` and is excluded from the published site (`docusau
 
 ## Lighter first load · 2026-12-23
 
-Status: pending deploy.
+Status: live, gh-pages ba3a5a3e (main 79378d4); 15 files on the live site equal the build.
 
 SEO-34, the blocking time. Code samples stay as served while a page starts; their buttons come alive one by one after the first touch, key or wheel turn, or after 8 seconds, and at once under the mouse (`src/theme/CodeBlock/`). The release channel's code loads after that moment too, so the start-up script goes from 782,091 to 555,030 bytes; the release record itself is still read at the start (`src/lib/release-feed.ts`). A first visit no longer loads the page twice: it reloaded itself when its worker first took over (`src/components/ReleaseGate/`). Local mobile Lighthouse on the home page: performance 91-94 to 97-100, blocking time 238-338 ms to 40-138 ms.
 
