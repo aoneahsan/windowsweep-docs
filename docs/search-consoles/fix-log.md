@@ -5,7 +5,7 @@ This folder sits under `docs/` and is excluded from the published site (`docusau
 
 ## Lighter first load · 2026-12-23
 
-Status: pending deploy.
+Status: live, gh-pages c0b4525f (main e360f85); 15 files on the live site equal the build.
 
 SEO-34, blocking time on the home page. Most of the first layout went on waiting for the font of each text size on a very long page. The lower blocks now wait: they are laid out in turns, in idle moments after the page has loaded, and a press on a section link lays out the rest first, so it lands on its heading.
 
