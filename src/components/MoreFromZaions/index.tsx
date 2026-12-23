@@ -44,6 +44,7 @@ export default function MoreFromZaions(): ReactNode {
   const slides = useSlides(rowRef);
   return (
     <section
+      data-later
       {...slides.holdProps}
       className={styles.band}
       data-showcase="more-from-zaions"

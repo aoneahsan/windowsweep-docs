@@ -307,10 +307,7 @@ const config: Config = {
   ],
 
   // /sitemap, /feed, /feed.xml, the 404 page's head and the noindex check on utility pages.
-  clientModules: [
-    './src/clientModules/quietPrefetch.ts',
-    './src/clientModules/wholePageForLinks.ts',
-  ],
+  clientModules: ['./src/clientModules/quietPrefetch.ts', './src/clientModules/layOutInTurns.ts'],
   plugins: [
     reactApart,
     noGlobalHighlighter,
