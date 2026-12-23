@@ -32,14 +32,21 @@ function configFromSite(fields: Record<string, unknown>): ReleaseConfig {
   };
 }
 
-/** Register after hydration; a newly active worker reloads the read-only docs page. */
+/** Register after hydration; a worker that replaces an earlier one reloads the read-only docs page. */
 function useSelfUpdate(): { check: () => Promise<void>; update: () => Promise<void> } {
   const registration = useRef<ServiceWorkerRegistration | null>(null);
   const reloading = useRef(false);
   const lastCheck = useRef(0);
   useEffect(() => {
     if (!('serviceWorker' in navigator)) return;
+    // On a first visit the worker takes a page that had none. That page is new already, and reloading it showed every
+    // new reader the page twice.
+    let controlled = Boolean(navigator.serviceWorker.controller);
     const onControllerChange = (): void => {
+      if (!controlled) {
+        controlled = true;
+        return;
+      }
       if (reloading.current) return;
       reloading.current = true;
       window.location.reload();

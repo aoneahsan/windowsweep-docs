@@ -1,9 +1,15 @@
-import { createClient, type RealtimeChannel, type SupabaseClient } from '@supabase/supabase-js';
+import type { RealtimeChannel, SupabaseClient } from '@supabase/supabase-js';
+import { afterQuietStart } from './quiet-start.ts';
 import { parseReleaseRecord, type ReleaseRecord } from './release-state.ts';
 
 type Config = { url: string; publishableKey: string; channel: 'production' | 'test' };
 
-/** Read one public release row; a broadcast is a signal to read, not data to trust. */
+/**
+ * Read one public release row; a broadcast is a signal to read, not data to trust.
+ *
+ * The row is read with a plain request as the page starts. The client that listens for broadcasts is 200 KB of script,
+ * so it loads once the reader has begun or the page has gone quiet.
+ */
 export function watchRelease(
   config: Config,
   onRecord: (record: ReleaseRecord | null) => void
@@ -12,14 +18,11 @@ export function watchRelease(
     queueMicrotask(() => onRecord(null));
     return () => undefined;
   }
-  let client: SupabaseClient;
+  let client: SupabaseClient | null = null;
   try {
     const url = new URL(config.url);
     if (url.protocol !== 'https:' && url.hostname !== 'localhost')
       throw new Error('Invalid release URL');
-    client = createClient(config.url, config.publishableKey, {
-      auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
-    });
   } catch {
     queueMicrotask(() => onRecord(null));
     return () => undefined;
@@ -42,15 +45,16 @@ export function watchRelease(
     pending = true;
     lastReadAt = Date.now();
     try {
-      const { data, error } = await client
-        .from('latest_app_releases')
-        .select('version,severity,reason,min_native_version')
-        .eq('platform', 'docs')
-        .eq('channel', config.channel)
-        .limit(1)
-        .maybeSingle();
-      if (error) throw error;
-      if (active) onRecord(parseReleaseRecord(data));
+      const response = await fetch(
+        `${config.url}/rest/v1/latest_app_releases?select=version,severity,reason,min_native_version&platform=eq.docs&channel=eq.${config.channel}&limit=1`,
+        {
+          headers: { apikey: config.publishableKey, Accept: 'application/json' },
+          cache: 'no-store',
+        }
+      );
+      if (!response.ok) throw new Error(`Release record: ${response.status}`);
+      const rows = (await response.json()) as unknown[];
+      if (active) onRecord(parseReleaseRecord(rows[0]));
     } catch {
       // Keep a release already seen in this tab, including an urgent block.
       // A cold offline start still uses any normal notice saved on this device.
@@ -64,9 +68,10 @@ export function watchRelease(
   };
 
   const join = (): void => {
-    if (!active) return;
-    if (channel) void client.removeChannel(channel);
-    const next = client
+    if (!active || !client) return;
+    const socket = client;
+    if (channel) void socket.removeChannel(channel);
+    const next = socket
       .channel(`releases:docs:${config.channel}`)
       .on('broadcast', { event: 'release' }, () => void read(true));
     channel = next;
@@ -78,7 +83,7 @@ export function watchRelease(
         void read(true);
       } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT' || status === 'CLOSED') {
         channel = null;
-        void client.removeChannel(next);
+        void socket.removeChannel(next);
         if (!retry) {
           retry = window.setTimeout(() => {
             retry = undefined;
@@ -96,8 +101,17 @@ export function watchRelease(
     void read(true);
     if (!channel && !retry) join();
   };
+  const listen = async (): Promise<void> => {
+    await afterQuietStart();
+    const { createClient } = await import('@supabase/supabase-js');
+    if (!active) return;
+    client = createClient(config.url, config.publishableKey, {
+      auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
+    });
+    join();
+  };
   void read(true);
-  join();
+  void listen().catch(() => undefined);
   document.addEventListener('visibilitychange', onVisible);
   window.addEventListener('focus', onVisible);
   window.addEventListener('online', onOnline);
@@ -107,6 +121,6 @@ export function watchRelease(
     window.removeEventListener('focus', onVisible);
     window.removeEventListener('online', onOnline);
     if (retry) window.clearTimeout(retry);
-    if (channel) void client.removeChannel(channel);
+    if (channel) void client?.removeChannel(channel);
   };
 }
