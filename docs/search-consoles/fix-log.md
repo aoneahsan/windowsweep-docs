@@ -109,3 +109,10 @@ yarn build                                                                      
 - Google sitemap: sc-domain:aoneahsan.com, 204
 - Bing API: not sent, no key (IndexNow covers Bing)
 - Yandex API: not sent, no token (IndexNow covers Yandex)
+
+### 2026-12-23 · seo-submit · docs
+
+- IndexNow: not sent, no key in the facts file
+- Google sitemap: sc-domain:aoneahsan.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
