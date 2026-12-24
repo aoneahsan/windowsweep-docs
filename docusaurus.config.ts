@@ -94,6 +94,7 @@ const config: Config = {
   projectName: 'windowsweep-docs',
 
   customFields: {
+    pageCount: { id: gaMeasurementId },
     releaseVersion: TOOL_VERSION,
     releaseChannel,
     supabaseUrl,
@@ -301,13 +302,16 @@ const config: Config = {
           ],
           createSitemapItems,
         },
-        ...(gaMeasurementId ? { gtag: { trackingID: gaMeasurementId, anonymizeIP: true } } : {}),
       } satisfies Preset.Options,
     ],
   ],
 
   // /sitemap, /feed, /feed.xml, the 404 page's head and the noindex check on utility pages.
-  clientModules: ['./src/clientModules/quietPrefetch.ts', './src/clientModules/layOutInTurns.ts'],
+  clientModules: [
+    './src/clientModules/pageCount.ts',
+    './src/clientModules/quietPrefetch.ts',
+    './src/clientModules/layOutInTurns.ts',
+  ],
   plugins: [
     reactApart,
     noGlobalHighlighter,
