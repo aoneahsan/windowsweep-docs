@@ -29,8 +29,8 @@
       "name": "Native Update",
       "visitName": "Native Update",
       "kind": "Developer service",
-      "url": "https://nativeupdate.aoneahsan.com/",
-      "docsUrl": "https://nativeupdate-docs.aoneahsan.com/",
+      "url": "https://nativeupdate.com/",
+      "docsUrl": "https://docs.nativeupdate.com/",
       "logo": "/img/ecosystem/native-update.svg",
       "mainOrder": 3,
       "line": "Sends a new web bundle to installed Capacitor apps. Flutter and React Native have SDKs of their own."
@@ -128,8 +128,8 @@
       "name": "Empora",
       "visitName": "Empora",
       "kind": "WordPress plugin",
-      "url": "https://empora.aoneahsan.com/",
-      "docsUrl": "https://empora-docs.aoneahsan.com/",
+      "url": "https://emporacommerce.com/",
+      "docsUrl": "https://docs.emporacommerce.com/",
       "logo": "/img/ecosystem/empora.svg",
       "mainOrder": 13,
       "line": "Store modules for WooCommerce in a single plugin, with licences handled on a separate web dashboard."
