@@ -1,6 +1,6 @@
 // Cache-free takeover worker. plugins/worker-fingerprint.ts writes the main bundle's name into BUILD after
 // every build, so an older tab's registration.update() always sees changed bytes.
-const BUILD = 'main.f7c49d9e.js';
+const BUILD = 'main.7ab0613e.js';
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (event) => event.waitUntil(self.clients.claim()));
 self.addEventListener('message', (event) => {
