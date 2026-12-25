@@ -7,8 +7,8 @@
       "name": "Rent Party",
       "visitName": "Rent Party",
       "kind": "Web app",
-      "url": "https://rentparty.aoneahsan.com/",
-      "docsUrl": "https://rentparty-docs.aoneahsan.com/",
+      "url": "https://playrentparty.com/",
+      "docsUrl": "https://docs.playrentparty.com/",
       "logo": "/img/ecosystem/rentparty.svg",
       "mainOrder": 1,
       "line": "Buy streets and collect rent with whoever is around. Short of players? CPU characters take the empty seats."
@@ -18,8 +18,8 @@
       "name": "LifeWell",
       "visitName": "LifeWell",
       "kind": "Web app",
-      "url": "https://lifewell.aoneahsan.com/",
-      "docsUrl": "https://lifewell-docs.aoneahsan.com/",
+      "url": "https://lifewellapp.com/",
+      "docsUrl": "https://docs.lifewellapp.com/",
       "logo": "/img/ecosystem/lifewell.svg",
       "mainOrder": 2,
       "line": "Notes and photos sit under the people and the days they belong to, on the web and on Android."

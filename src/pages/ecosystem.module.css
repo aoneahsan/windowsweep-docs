@@ -24,7 +24,8 @@
 }
 
 .views button[aria-pressed='true'] {
-  color: var(--ifm-background-color);
+  /* Infima's page background is transparent in the light theme, so the label takes the surface colour. */
+  color: var(--ifm-background-surface-color);
   background: var(--ifm-color-primary-darkest);
   border-color: var(--ifm-color-primary-darkest);
 }
