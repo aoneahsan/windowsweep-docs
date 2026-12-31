@@ -1,6 +1,12 @@
 # Packages — windowsweep Docs
 
-**Last updated:** 2026-11-27. This internal inventory is excluded from the published site.
+**Last updated:** 2027-01-01. This internal inventory is excluded from the published site.
+
+## 2027-01-01: every package at its latest
+
+- **`package.json`:** 8 updated; majors: `strata-storage` ^3.1.4 → ^5.0.1.
+- Node 26.15.1; indirect packages refreshed inside their ranges.
+- This section replaces older notes below that say otherwise.
 
 ## Manifest unit
 
